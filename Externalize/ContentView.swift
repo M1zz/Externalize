@@ -402,19 +402,24 @@ struct MemoRow: View {
 struct MemoMeta: View {
     let memo: Memo
     let now: Date
+    @Environment(\.dynamicTypeSize) private var typeSize
+
+    /// 한 줄에 늘어놓는다. 아주 큰 글자에서는 한 줄에 안 들어가 조각마다 줄을 바꾼다 — 잘리지 않게.
+    private var layout: AnyLayout {
+        typeSize.isAccessibilitySize
+            ? AnyLayout(VStackLayout(alignment: .leading, spacing: 2))
+            : AnyLayout(HStackLayout(spacing: 4))
+    }
 
     var body: some View {
-        HStack(spacing: 4) {
+        layout {
             if let remindAt = memo.remindAt, remindAt > now {
-                Image(systemName: "bell")
-                Text(remindAt, format: .relative(presentation: .named))
+                HStack(spacing: 4) { Image(systemName: "bell"); Text(remindAt, format: .relative(presentation: .named)) }
                 Text(remindAt, style: .time)
             } else if memo.isStale(at: now) {
-                Image(systemName: "exclamationmark.circle")
-                Text("Waiting over a day")
+                HStack(spacing: 4) { Image(systemName: "exclamationmark.circle"); Text("Waiting over a day") }
             } else {
-                Image(systemName: "clock")
-                Text(memo.waitingSince, format: .relative(presentation: .named))
+                HStack(spacing: 4) { Image(systemName: "clock"); Text(memo.waitingSince, format: .relative(presentation: .named)) }
             }
             if memo.postponeCount >= 2 {
                 Text("· Put off \(memo.postponeCount) times")
