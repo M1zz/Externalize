@@ -120,6 +120,8 @@ struct OnboardingPage {
 
 struct OnboardingPageView: View {
     let page: OnboardingPage
+    /// 줄 앞 아이콘 칸. 글자와 같이 커져야 큰 글자에서 아이콘이 글 위로 겹치지 않는다.
+    @ScaledMetric private var iconWidth: CGFloat = 28
 
     var body: some View {
         ScrollView {
@@ -148,7 +150,7 @@ struct OnboardingPageView: View {
                         } icon: {
                             Image(systemName: point.symbol)
                                 .foregroundStyle(.tint)
-                                .frame(width: 28)
+                                .frame(width: iconWidth)
                         }
                     }
                 }

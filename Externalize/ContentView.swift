@@ -218,14 +218,27 @@ struct ContentView: View {
 
     private var captureBar: some View {
         HStack(spacing: 10) {
-            TextField("What's on your mind?", text: $draft, axis: .vertical)
+            // 자리 글(placeholder)은 큰 글자에서 한 줄로 말줄임된다 — 비어 있을 때 같은 글을 밑에 깔아
+            // 줄을 넘기게 하고, 입력 칸은 그 위에 겹친다. 칸 높이는 둘 중 큰 쪽을 따른다.
+            ZStack(alignment: .topLeading) {
+                if draft.isEmpty {
+                    Text("What's on your mind?")
+                        .foregroundStyle(.tertiary)
+                        .accessibilityHidden(true)
+                }
+                TextField(text: $draft, prompt: Text(verbatim: ""), axis: .vertical) {
+                    Text("What's on your mind?")
+                }
                 .lineLimit(1...4)
                 .focused($isCaptureFocused)
                 .submitLabel(.done)
                 .onSubmit(capture)
-                .padding(.horizontal, 14)
-                .padding(.vertical, 10)
-                .background(Color(uiColor: .secondarySystemBackground), in: RoundedRectangle(cornerRadius: 20))
+            }
+            .padding(.horizontal, 14)
+            .padding(.vertical, 10)
+            .contentShape(Rectangle())
+            .onTapGesture { isCaptureFocused = true }  // 입력 칸보다 긴 자리 글 아랫줄을 눌러도 쓰기 시작
+            .background(Color(uiColor: .secondarySystemBackground), in: RoundedRectangle(cornerRadius: 20))
 
             Button(action: capture) {
                 Image(systemName: "arrow.up.circle.fill")
