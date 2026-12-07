@@ -13,6 +13,7 @@ struct ContentView: View {
     @State private var isShowingOnboarding = !UserDefaults.standard.bool(forKey: OnboardingKey.completed)
     @State private var isReviewing = false
     @State private var isShowingSettings = false
+    @State private var isLookingBack = false
     @State private var deciding: Memo?
     @State private var scheduling: Memo?
     /// iPhone Duo unfolded: the memo whose endings stand on the other side of the fold.
@@ -38,6 +39,13 @@ struct ContentView: View {
                 .navigationTitle("Externalize")
                 .toolbar {
                     ToolbarItemGroup(placement: .topBarTrailing) {
+                        Button {
+                            isLookingBack = true
+                        } label: {
+                            Image(systemName: "chart.bar")
+                        }
+                        .accessibilityLabel("Looking back")
+
                         Button {
                             isShowingOnboarding = true
                         } label: {
@@ -65,6 +73,10 @@ struct ContentView: View {
                         scheduling = nil
                         model.schedule(memo, at: date)
                     }
+                }
+                .sheet(isPresented: $isLookingBack) {
+                    InsightsView { memo in deciding = memo }
+                        .environment(model)
                 }
                 .sheet(isPresented: $isShowingSettings) {
                     SettingsView()

@@ -94,8 +94,10 @@ final class AppDelegate: NSObject, UIApplicationDelegate, UNUserNotificationCent
         let memo = memoID.flatMap { id in repository.load().first { $0.id == id } }
 
         switch response.actionIdentifier {
-        case ReminderScheduler.doneAction, ReminderScheduler.dropAction:
-            if let memo { repository.resolve(id: memo.id) }
+        case ReminderScheduler.doneAction:
+            if let memo { repository.resolve(id: memo.id, as: .done) }
+        case ReminderScheduler.dropAction:
+            if let memo { repository.resolve(id: memo.id, as: .dropped) }
         case ReminderScheduler.tomorrowAction:
             if let memo, let date = ScheduleOption.tomorrowMorning.date() {
                 repository.update(memo.scheduled(for: date))

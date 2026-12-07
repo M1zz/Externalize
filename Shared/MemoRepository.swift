@@ -48,12 +48,21 @@ struct MemoRepository: Sendable {
     }
 
     /// Done or dropped — either way it leaves your head and this list.
-    func resolve(id: UUID) {
+    func resolve(id: UUID, as outcome: Outcome) {
         let all = readAll()
-        let remaining = all.filter { $0.id != id }
-        guard remaining.count != all.count else { return }
-        write(remaining)
+        guard let memo = all.first(where: { $0.id == id }) else { return }
+        write(all.filter { $0.id != id })
+        DecisionLog.shared.record(memo, outcome: outcome)
         ResolvedCounter.increment()
+    }
+
+    /// Changed your mind about an ending — it waits for a decision again.
+    func bringBack(_ record: DecisionRecord) {
+        var all = readAll()
+        guard !all.contains(where: { $0.id == record.id }) else { return }
+        all.append(record.memo)
+        write(all)
+        DecisionLog.shared.remove(id: record.id)
     }
 
     // MARK: - Private

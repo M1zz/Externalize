@@ -35,18 +35,24 @@ final class MemoModel {
 
     /// "Do it now" — a two-minute thing you just took care of.
     func complete(_ memo: Memo) {
-        repository.resolve(id: memo.id)
+        repository.resolve(id: memo.id, as: .done)
         refresh()
     }
 
     /// "Drop it" — turns out it didn't need doing.
     func drop(_ memo: Memo) {
-        repository.resolve(id: memo.id)
+        repository.resolve(id: memo.id, as: .dropped)
         refresh()
     }
 
     func schedule(_ memo: Memo, at date: Date) {
         repository.update(memo.scheduled(for: date))
+        refresh()
+    }
+
+    /// An ending taken back from the history.
+    func bringBack(_ record: DecisionRecord) {
+        repository.bringBack(record)
         refresh()
     }
 
