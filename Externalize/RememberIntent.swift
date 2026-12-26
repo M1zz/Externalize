@@ -149,6 +149,7 @@ struct ExternalizeShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: RememberIntent(),
             phrases: [
+                "Write this down in \(.applicationName)",
                 "Remember in \(.applicationName)",
                 "\(.applicationName) this",
             ],
