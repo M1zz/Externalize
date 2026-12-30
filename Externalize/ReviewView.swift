@@ -53,6 +53,7 @@ struct ReviewView: View {
             if current != nil, total > 0 {
                 Text("\(min(settledCount + 1, total)) of \(total)")
                     .font(.subheadline.monospacedDigit().weight(.semibold))
+                    .leeoRolling(settledCount)
                     .foregroundStyle(.secondary)
                 ProgressView(value: Double(settledCount), total: Double(max(total, 1)))
                     .frame(maxWidth: 120)

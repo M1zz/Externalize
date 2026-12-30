@@ -1,4 +1,5 @@
 import Charts
+import LeeoKit
 import SwiftUI
 
 /// Looking back: what you settled this week, what keeps getting put off, and every recent ending.
@@ -131,6 +132,7 @@ private struct Figure: View {
         VStack(spacing: 2) {
             Text(value, format: .number)
                 .font(.system(.title, design: .rounded).weight(.bold).monospacedDigit())
+                .leeoRolling(value)
                 .foregroundStyle(tint)
             Text(title)
                 .font(.caption)
