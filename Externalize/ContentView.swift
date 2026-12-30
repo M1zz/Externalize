@@ -152,6 +152,7 @@ struct ContentView: View {
                     } label: {
                         Label("Settle them now (\(model.open.count))", systemImage: "checklist")
                             .font(.headline)
+                            .leeoRolling(model.open.count)
                             .frame(maxWidth: .infinity)
                             .padding(.vertical, 6)
                     }
