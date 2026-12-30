@@ -31,6 +31,8 @@ struct ReviewView: View {
             }
         }
         .animation(.snappy, value: current?.id)
+        // 조명 변화: 하나씩 다 정리하고 나면 화면에 따뜻한 빛이 든다
+        .leeoWarmth(current == nil && settledCount > 0)
         .sensoryFeedback(.success, trigger: feedback)
         .onAppear {
             total = model.open.count

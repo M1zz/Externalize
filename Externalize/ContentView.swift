@@ -190,6 +190,8 @@ struct ContentView: View {
         .animation(.default, value: model.open)
         .animation(.default, value: model.scheduled)
         .scrollDismissesKeyboard(.interactively)
+        // 물러나기: 하나를 끝내거나 내려놓으면 남은 목록 전체를 한 번 보여 주며 맺는다
+        .leeoPullOut(trigger: resolveCount)
     }
 
     private func row(for memo: Memo) -> some View {
