@@ -139,10 +139,6 @@
         "a": "O wybranej porze przychodzi powiadomienie. Przytrzymaj je, żeby od razu wybrać „Zrobione”, „Jutro rano” albo „Odpuść”. Jeśli nic nie zrobisz, wróci do „W głowie” i załatwisz ją następnym razem."
       },
       {
-        "q": "Czy da się przywrócić sprawę oznaczoną jako zrobiona lub odpuszczoną?",
-        "a": "Nie. Załatwione sprawy znikają z listy i nie ma archiwum. Jeśli nie masz pewności, lepiej wyznacz czas, niż odpuszczać."
-      },
-      {
         "q": "Czy zapiski przejdą na nowego iPhone’a?",
         "a": "Nie. Wszystko zostaje tylko na tym urządzeniu i nigdy nie trafia do iCloud ani na serwer. Usunięcie aplikacji usuwa też zapiski."
       },

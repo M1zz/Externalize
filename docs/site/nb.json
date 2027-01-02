@@ -139,10 +139,6 @@
         "a": "Du får et varsel på tidspunktet du valgte. Hold fingeren på det for å velge «Ferdig», «I morgen tidlig» eller «Dropp det» med en gang. Gjør du ingenting, havner den i «I hodet ditt» igjen, og du avgjør den neste gang."
       },
       {
-        "q": "Kan jeg hente tilbake noe jeg har markert som ferdig eller droppet?",
-        "a": "Nei. Avgjorte ting forsvinner fra listen, og det finnes ikke noe arkiv. Er du usikker, velg heller en tid enn å droppe det."
-      },
-      {
         "q": "Blir tingene mine med til en ny iPhone?",
         "a": "Nei. Alt blir på denne enheten og sendes aldri til iCloud eller en server. Sletter du appen, forsvinner det også."
       },

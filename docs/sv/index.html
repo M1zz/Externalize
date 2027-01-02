@@ -9,7 +9,7 @@
   <meta name="theme-color" content="#0a0d0f" media="(prefers-color-scheme: dark)">
   <meta name="apple-itunes-app" content="app-id=6813393019">
   <link rel="canonical" href="https://m1zz.github.io/Externalize/sv/">
-  <link rel="alternate" hreflang="ko" href="https://m1zz.github.io/Externalize/">
+  <link rel="alternate" hreflang="ko" href="https://m1zz.github.io/Externalize/ko/">
   <link rel="alternate" hreflang="en" href="https://m1zz.github.io/Externalize/en/">
   <link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/Externalize/zh-Hans/">
   <link rel="alternate" hreflang="zh-Hant" href="https://m1zz.github.io/Externalize/zh-Hant/">
@@ -32,7 +32,7 @@
   <link rel="alternate" hreflang="pl" href="https://m1zz.github.io/Externalize/pl/">
   <link rel="alternate" hreflang="sv" href="https://m1zz.github.io/Externalize/sv/">
   <link rel="alternate" hreflang="tr" href="https://m1zz.github.io/Externalize/tr/">
-  <link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/Externalize/">
+  <link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/Externalize/en/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Externalize: skriv ner nu, avgör ikväll">
   <meta property="og:description" content="Det du kommer att tänka på skriver du ner med några ord och släpper. På kvällen får allt ett slut: gör det, välj en tid eller släng det.">
@@ -124,7 +124,6 @@
 <details><summary>Kan jag ändra eller stänga av kvällspåminnelsen?</summary><p>Tryck på kugghjulet uppe till höger ▸ Kvällspåminnelse för att ändra tiden eller stänga av den. Den är kl. 21.00 som standard och hörs inte de dagar inget är kvar.</p></details>
 <details><summary>Jag får inga notiser.</summary><p>Om Externalize-inställningarna säger att notiser är avstängda, tryck på knappen där och slå på dem i iPhones inställningar. De dagar inget är kvar kommer ingen kvällspåminnelse, och det är som det ska.</p></details>
 <details><summary>Hur kommer en tidsatt sak tillbaka?</summary><p>Du får en notis vid tiden du valde. Håll fingret på den för att direkt välja ”Klart”, ”I morgon bitti” eller ”Släng det”. Gör du ingenting hamnar den i ”I huvudet” igen och du avgör den nästa gång.</p></details>
-<details><summary>Kan jag få tillbaka något jag markerat som klart eller slängt?</summary><p>Nej. Avgjorda saker försvinner från listan och det finns inget arkiv. Är du osäker, välj hellre en tid än att slänga.</p></details>
 <details><summary>Följer mina saker med till en ny iPhone?</summary><p>Nej. Allt stannar på den här enheten och skickas aldrig till iCloud eller en server. Raderar du appen försvinner det också.</p></details>
 <details><summary>Vilka enheter fungerar den på?</summary><p>iPhone med iOS 17 eller senare.</p></details></div>
       <p class="contact">Frågor eller en bugg? Skriv till <a href="mailto:leeo@kakao.com">leeo@kakao.com</a>. Ange gärna iPhone-modell och iOS-version, så kan vi kolla snabbare.</p>
@@ -137,7 +136,7 @@
   </main>
 
   <footer>
-    <nav id="languages" class="langs" aria-label="Språk"><a href="../" hreflang="ko" lang="ko">한국어</a>
+    <nav id="languages" class="langs" aria-label="Språk"><a href="../ko/" hreflang="ko" lang="ko">한국어</a>
 <a href="../en/" hreflang="en" lang="en">English</a>
 <a href="../zh-Hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
 <a href="../zh-Hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
@@ -171,6 +170,8 @@
     document.querySelectorAll(".langs a").forEach(a => a.addEventListener("click", () => {
       try { localStorage.setItem("sitegen-lang", a.hreflang) } catch (e) {}
     }));
+    const ct = new URLSearchParams(location.search).get("ct");   // 홍보 글에서 왔으면 그 글의 꼬리표를 App Store 까지
+    if (/^[a-z0-9-]{1,40}$/.test(ct)) document.querySelectorAll('a[href*="ct=web-landing"]').forEach(a => a.href = a.href.replace("ct=web-landing", "ct=" + ct));
   </script>
   <script src="../demo.js"></script>
 </body>

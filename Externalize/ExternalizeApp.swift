@@ -26,6 +26,8 @@ struct ExternalizeApp: App {
                 .task { await ExternalizeSpec.tipJar.startStandalone() }
                 // iPhone Duo: measures the fold and keeps sheets and alerts off it (LeeoKit Fold).
                 .foldAware()
+                .leeoCelebrations(appName: ExternalizeSpec.displayName)
+                .leeoFeedbackReplyNotice(ExternalizeSpec.self)
         }
     }
 }

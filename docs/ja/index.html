@@ -9,7 +9,7 @@
   <meta name="theme-color" content="#0a0d0f" media="(prefers-color-scheme: dark)">
   <meta name="apple-itunes-app" content="app-id=6813393019">
   <link rel="canonical" href="https://m1zz.github.io/Externalize/ja/">
-  <link rel="alternate" hreflang="ko" href="https://m1zz.github.io/Externalize/">
+  <link rel="alternate" hreflang="ko" href="https://m1zz.github.io/Externalize/ko/">
   <link rel="alternate" hreflang="en" href="https://m1zz.github.io/Externalize/en/">
   <link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/Externalize/zh-Hans/">
   <link rel="alternate" hreflang="zh-Hant" href="https://m1zz.github.io/Externalize/zh-Hant/">
@@ -32,7 +32,7 @@
   <link rel="alternate" hreflang="pl" href="https://m1zz.github.io/Externalize/pl/">
   <link rel="alternate" hreflang="sv" href="https://m1zz.github.io/Externalize/sv/">
   <link rel="alternate" hreflang="tr" href="https://m1zz.github.io/Externalize/tr/">
-  <link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/Externalize/">
+  <link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/Externalize/en/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Externalize：思いついたら書いて、夜に片付ける">
   <meta property="og:description" content="ふと思い出したやることは、数文字書いて頭から手放しましょう。夜に残ったものを「今やる」「時間を決める」「捨てる」で片付けます。全機能無料。">
@@ -124,7 +124,6 @@
 <details><summary>夜のお知らせの時刻を変えたい、オフにしたい。</summary><p>右上の歯車 ▸ 夜のお知らせで、時刻の変更やオフができます。初期設定は夜9時で、残っているものがない日は鳴りません。</p></details>
 <details><summary>通知が届きません。</summary><p>Externalizeの設定に通知がオフになっているという案内が出ていたら、そのボタンからiPhoneの設定で通知をオンにしてください。残っているものがない日に夜のお知らせが来ないのは正常です。</p></details>
 <details><summary>時間を決めたものはどう戻ってきますか？</summary><p>決めた時刻に通知が届きます。通知を長押しすると「完了」「明日の朝」「捨てる」をその場で選べます。何も選ばなければ「頭に残っていること」に戻り、次の片付けで結論を出します。</p></details>
-<details><summary>「完了」や「捨てる」を選んだものは元に戻せますか？</summary><p>いいえ。結論を出したものはリストから消え、アーカイブもありません。まだ迷っているなら、捨てずに時間を決めておきましょう。</p></details>
 <details><summary>機種変更すると内容は引き継がれますか？</summary><p>いいえ。内容はこのデバイスの中だけに保存され、iCloudやサーバーには送られません。アプリを削除すると一緒に消えます。</p></details>
 <details><summary>どのデバイスで使えますか？</summary><p>iOS 17以降のiPhoneで使えます。</p></details></div>
       <p class="contact">ご質問や不具合は <a href="mailto:leeo@kakao.com">leeo@kakao.com</a> までお送りください。iPhoneの機種とiOSのバージョンを書いていただけると、早く確認できます。</p>
@@ -137,7 +136,7 @@
   </main>
 
   <footer>
-    <nav id="languages" class="langs" aria-label="言語"><a href="../" hreflang="ko" lang="ko">한국어</a>
+    <nav id="languages" class="langs" aria-label="言語"><a href="../ko/" hreflang="ko" lang="ko">한국어</a>
 <a href="../en/" hreflang="en" lang="en">English</a>
 <a href="../zh-Hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
 <a href="../zh-Hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
@@ -171,6 +170,8 @@
     document.querySelectorAll(".langs a").forEach(a => a.addEventListener("click", () => {
       try { localStorage.setItem("sitegen-lang", a.hreflang) } catch (e) {}
     }));
+    const ct = new URLSearchParams(location.search).get("ct");   // 홍보 글에서 왔으면 그 글의 꼬리표를 App Store 까지
+    if (/^[a-z0-9-]{1,40}$/.test(ct)) document.querySelectorAll('a[href*="ct=web-landing"]').forEach(a => a.href = a.href.replace("ct=web-landing", "ct=" + ct));
   </script>
   <script src="../demo.js"></script>
 </body>

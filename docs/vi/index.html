@@ -9,7 +9,7 @@
   <meta name="theme-color" content="#0a0d0f" media="(prefers-color-scheme: dark)">
   <meta name="apple-itunes-app" content="app-id=6813393019">
   <link rel="canonical" href="https://m1zz.github.io/Externalize/vi/">
-  <link rel="alternate" hreflang="ko" href="https://m1zz.github.io/Externalize/">
+  <link rel="alternate" hreflang="ko" href="https://m1zz.github.io/Externalize/ko/">
   <link rel="alternate" hreflang="en" href="https://m1zz.github.io/Externalize/en/">
   <link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/Externalize/zh-Hans/">
   <link rel="alternate" hreflang="zh-Hant" href="https://m1zz.github.io/Externalize/zh-Hant/">
@@ -32,7 +32,7 @@
   <link rel="alternate" hreflang="pl" href="https://m1zz.github.io/Externalize/pl/">
   <link rel="alternate" hreflang="sv" href="https://m1zz.github.io/Externalize/sv/">
   <link rel="alternate" hreflang="tr" href="https://m1zz.github.io/Externalize/tr/">
-  <link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/Externalize/">
+  <link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/Externalize/en/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Externalize: nghĩ ra thì ghi, tối nay giải quyết">
   <meta property="og:description" content="Việc gì chợt nảy ra trong đầu, ghi vài chữ rồi buông. Buổi tối, mỗi việc đều có hồi kết: làm ngay, hẹn giờ hoặc bỏ đi. Mọi tính năng đều miễn phí.">
@@ -124,7 +124,6 @@
 <details><summary>Muốn đổi giờ hoặc tắt nhắc buổi tối?</summary><p>Chạm biểu tượng bánh răng góc trên bên phải ▸ Nhắc buổi tối để đổi giờ hoặc tắt. Mặc định là 21:00, và những ngày không còn việc gì thì không nhắc.</p></details>
 <details><summary>Không nhận được thông báo.</summary><p>Nếu phần cài đặt của Externalize báo thông báo đang tắt, hãy chạm nút ở đó để bật trong Cài đặt của iPhone. Ngày không còn việc gì thì không có nhắc buổi tối, đó là bình thường.</p></details>
 <details><summary>Việc đã hẹn giờ quay lại thế nào?</summary><p>Đến giờ đã chọn bạn sẽ nhận thông báo. Chạm và giữ thông báo để chọn ngay “Xong”, “Sáng mai” hoặc “Bỏ đi”. Nếu không chọn gì, việc đó quay về “Đang trong đầu” và bạn giải quyết ở lần sau.</p></details>
-<details><summary>Việc đã bấm Xong hoặc Bỏ đi có lấy lại được không?</summary><p>Không. Việc đã giải quyết sẽ biến khỏi danh sách và không có kho lưu trữ. Nếu còn phân vân, hãy hẹn giờ thay vì bỏ đi.</p></details>
 <details><summary>Đổi điện thoại thì dữ liệu có chuyển theo không?</summary><p>Không. Mọi thứ chỉ lưu trên thiết bị này, không gửi lên iCloud hay máy chủ. Xóa ứng dụng thì dữ liệu cũng bị xóa.</p></details>
 <details><summary>Dùng được trên thiết bị nào?</summary><p>iPhone chạy iOS 17 trở lên.</p></details></div>
       <p class="contact">Có câu hỏi hoặc gặp lỗi? Gửi thư đến <a href="mailto:leeo@kakao.com">leeo@kakao.com</a>. Ghi kèm đời iPhone và phiên bản iOS sẽ giúp chúng tôi kiểm tra nhanh hơn.</p>
@@ -137,7 +136,7 @@
   </main>
 
   <footer>
-    <nav id="languages" class="langs" aria-label="Ngôn ngữ"><a href="../" hreflang="ko" lang="ko">한국어</a>
+    <nav id="languages" class="langs" aria-label="Ngôn ngữ"><a href="../ko/" hreflang="ko" lang="ko">한국어</a>
 <a href="../en/" hreflang="en" lang="en">English</a>
 <a href="../zh-Hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
 <a href="../zh-Hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
@@ -171,6 +170,8 @@
     document.querySelectorAll(".langs a").forEach(a => a.addEventListener("click", () => {
       try { localStorage.setItem("sitegen-lang", a.hreflang) } catch (e) {}
     }));
+    const ct = new URLSearchParams(location.search).get("ct");   // 홍보 글에서 왔으면 그 글의 꼬리표를 App Store 까지
+    if (/^[a-z0-9-]{1,40}$/.test(ct)) document.querySelectorAll('a[href*="ct=web-landing"]').forEach(a => a.href = a.href.replace("ct=web-landing", "ct=" + ct));
   </script>
   <script src="../demo.js"></script>
 </body>

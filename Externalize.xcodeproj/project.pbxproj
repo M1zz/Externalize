@@ -12,6 +12,13 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
+		EA5E00000000000000000037 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = EA5E00000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EA5E00000000000000000002;
+			remoteInfo = Externalize;
+		};
 		EA5E00000000000000000018 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = EA5E00000000000000000001 /* Project object */;
@@ -36,6 +43,7 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		EA5E00000000000000000031 /* ExternalizeTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ExternalizeTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		EA5E00000000000000000004 /* Externalize.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Externalize.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		EA5E00000000000000000005 /* ExternalizeWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ExternalizeWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		EA5E0000000000000000000D /* Externalize.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Externalize.entitlements; sourceTree = "<group>"; };
@@ -71,6 +79,11 @@
 			path = ExternalizeWidget;
 			sourceTree = "<group>";
 		};
+		EA5E00000000000000000032 /* ExternalizeTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ExternalizeTests;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -89,6 +102,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		EA5E00000000000000000034 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -98,6 +118,7 @@
 				EA5E00000000000000000006 /* Externalize */,
 				EA5E00000000000000000008 /* ExternalizeWidget */,
 				EA5E00000000000000000007 /* Shared */,
+				EA5E00000000000000000032 /* ExternalizeTests */,
 				EA5E0000000000000000000C /* Config */,
 				EA5E0000000000000000000B /* Products */,
 			);
@@ -108,6 +129,7 @@
 			children = (
 				EA5E00000000000000000004 /* Externalize.app */,
 				EA5E00000000000000000005 /* ExternalizeWidgetExtension.appex */,
+				EA5E00000000000000000031 /* ExternalizeTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -173,6 +195,27 @@
 			productReference = EA5E00000000000000000005 /* ExternalizeWidgetExtension.appex */;
 			productType = "com.apple.product-type.app-extension";
 		};
+		EA5E00000000000000000030 /* ExternalizeTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EA5E00000000000000000038 /* Build configuration list for PBXNativeTarget "ExternalizeTests" */;
+			buildPhases = (
+				EA5E00000000000000000033 /* Sources */,
+				EA5E00000000000000000034 /* Frameworks */,
+				EA5E00000000000000000035 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EA5E00000000000000000036 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				EA5E00000000000000000032 /* ExternalizeTests */,
+			);
+			name = ExternalizeTests;
+			productName = ExternalizeTests;
+			productReference = EA5E00000000000000000031 /* ExternalizeTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -188,6 +231,10 @@
 					};
 					EA5E00000000000000000003 = {
 						CreatedOnToolsVersion = 16.0;
+					};
+					EA5E00000000000000000030 = {
+						CreatedOnToolsVersion = 27.0;
+						TestTargetID = EA5E00000000000000000002;
 					};
 				};
 			};
@@ -233,6 +280,7 @@
 			targets = (
 				EA5E00000000000000000002 /* Externalize */,
 				EA5E00000000000000000003 /* ExternalizeWidgetExtension */,
+				EA5E00000000000000000030 /* ExternalizeTests */,
 			);
 		};
 /* End PBXProject section */
@@ -246,6 +294,13 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		EA5E00000000000000000016 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EA5E00000000000000000035 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -269,6 +324,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		EA5E00000000000000000033 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -276,6 +338,11 @@
 			isa = PBXTargetDependency;
 			target = EA5E00000000000000000003 /* ExternalizeWidgetExtension */;
 			targetProxy = EA5E00000000000000000018 /* PBXContainerItemProxy */;
+		};
+		EA5E00000000000000000036 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EA5E00000000000000000002 /* Externalize */;
+			targetProxy = EA5E00000000000000000037 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -519,6 +586,36 @@
 			};
 			name = Release;
 		};
+		EA5E00000000000000000039 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = QGAQ3AY3R3;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.devkoan.externalize.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Externalize.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Externalize";
+			};
+			name = Debug;
+		};
+		EA5E0000000000000000003A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = QGAQ3AY3R3;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.devkoan.externalize.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Externalize.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Externalize";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -549,6 +646,15 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		EA5E00000000000000000038 /* Build configuration list for PBXNativeTarget "ExternalizeTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EA5E00000000000000000039 /* Debug */,
+				EA5E0000000000000000003A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
@@ -557,7 +663,7 @@
 			repositoryURL = "https://github.com/M1zz/LeeoKit.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 4.6.0;
+				minimumVersion = 4.9.0;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */

@@ -36,18 +36,9 @@ struct SettingsView: View {
                     }
                 }
 
-                // 친구에게 소개하기 — App Store ID 가 없으면 그리지 않는다
-                Section {
-                    LeeoShareAppLink<ExternalizeSpec>()
-                    // 개발자 응원하기 — 판매 중인 팁이 있어야 선다
-                    LeeoTipJarLink<ExternalizeSpec>(tipJar: ExternalizeSpec.tipJar)
-                }
-
-                Section {
-                    NavigationLink { LeeoVaultView(appName: ExternalizeSpec.displayName) } label: {
-                        Label(LeeoVaultText.entry, systemImage: "externaldrive.badge.timemachine")
-                    }
-                }
+                // 팁은 판매 중일 때만 선다. 의견 · 앞으로 만들 기능 · 소개 · 백업은 LeeoKit 이 정한 차례로.
+                LeeoCheerSection<ExternalizeSpec>(tipJar: ExternalizeSpec.tipJar)
+                LeeoSupportSections<ExternalizeSpec>()
             }
             .navigationTitle("Settings")
             .navigationBarTitleDisplayMode(.inline)

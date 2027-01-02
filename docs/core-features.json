@@ -1,0 +1,42 @@
+{
+  "features": [
+    {
+      "id": "capture",
+      "title": "떠오른 것을 적고 다시 찾기",
+      "test": "ExternalizeTests/CaptureTests",
+      "steps": [
+        "입력줄에 몇 글자 적는다",
+        "앱을 껐다 켠다"
+      ],
+      "expect": "적은 것이 목록에 그대로 있다"
+    },
+    {
+      "id": "settle",
+      "title": "했어요 · 버리기 · 되살리기",
+      "test": "ExternalizeTests/SettleTests",
+      "steps": [
+        "하나를 했어요로, 하나를 버리기로 끝낸다",
+        "돌아보기에서 하나를 되살린다"
+      ],
+      "expect": "끝낸 것은 목록에서 빠지고 기록에 남으며, 되살리면 목록으로 돌아온다"
+    },
+    {
+      "id": "schedule",
+      "title": "시간 정하기와 저녁 알림 시각",
+      "test": "ExternalizeTests/ScheduleTests",
+      "steps": [
+        "내일 아침으로 미룬다"
+      ],
+      "expect": "그 시각까지 목록에서 비켜 있다가 돌아오고, 저녁 알림은 하루 한 번 정한 시각에 잡힌다"
+    },
+    {
+      "id": "notify",
+      "title": "알림 도착",
+      "steps": [
+        "하나를 적고 설정 ▸ 저녁 알림을 2분 뒤로 바꾼다",
+        "앱을 닫고 기다린다"
+      ],
+      "expect": "남은 개수가 적힌 알림이 온다"
+    }
+  ]
+}

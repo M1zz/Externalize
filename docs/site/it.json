@@ -139,10 +139,6 @@
         "a": "All’orario scelto arriva una notifica. Tienila premuta per scegliere subito «Fatto», «Domani mattina» o «Lascia perdere». Se non fai nulla, torna in «In mente» e la chiudi la volta dopo."
       },
       {
-        "q": "Posso recuperare una voce segnata come fatta o lasciata perdere?",
-        "a": "No. Le voci chiuse escono dalla lista e non c’è un archivio. Se hai dubbi, scegli un orario invece di lasciar perdere."
-      },
-      {
         "q": "Le mie voci passano su un nuovo iPhone?",
         "a": "No. Tutto resta su questo dispositivo e non viene mai inviato a iCloud o a un server. Se elimini l’app, si cancella anche il contenuto."
       },

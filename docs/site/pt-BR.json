@@ -139,10 +139,6 @@
         "a": "Chega uma notificação no horário escolhido. Toque e segure para escolher “Feito”, “Amanhã de manhã” ou “Descartar”. Se você não fizer nada, ela volta para “Na sua cabeça” e você resolve na próxima vez."
       },
       {
-        "q": "Dá para recuperar algo que marquei como feito ou descartei?",
-        "a": "Não. O que foi resolvido sai da lista e não há arquivo. Se ainda está em dúvida, escolha um horário em vez de descartar."
-      },
-      {
         "q": "As anotações vão para um iPhone novo?",
         "a": "Não. Tudo fica neste aparelho e nunca vai para o iCloud nem para um servidor. Se apagar o app, elas são apagadas também."
       },

@@ -40,7 +40,7 @@
     <img src="../icon.png" alt="">
     <div>
       <h1>Zásady ochrany soukromí</h1>
-      <p>Externalize · Platné od 16. října 2026</p>
+      <p>Externalize · Platné od 2. ledna 2027</p>
     </div>
   </header>
 
@@ -75,58 +75,41 @@
     <a href="privacy.html" aria-current="page">Zásady ochrany soukromí</a>
   </nav>
 
-  <section class="card">
-    <h2>Shrnutí</h2>
-    <p>Externalize neshromažďuje osobní údaje. Není tu žádný účet, přihlašování, reklama ani analytika třetích stran.
-    Poznámky, které napíšete, zůstávají ve vašem iPhonu a po uplynutí času se samy smažou.
-    Aby bylo možné zjistit, kolik lidí aplikaci používá, a opravovat pády, odesílá pouze anonymní statistiky používání a hlášení o pádech.</p>
-  </section>
+  <section class="card"><!--leeokit:privacy mode=kit updated=2027-01-02-->
+<h2>Co se odesílá vývojáři</h2>
+<p style="margin:.7em 0">Abychom věděli, kolik lidí aplikaci používá, a mohli opravovat chyby, odesílá aplikace níže uvedené informace do úložiště Apple iCloud (CloudKit) vývojáře. Odesílají se jen tehdy, když je zařízení přihlášené k iCloudu, a čte je pouze vývojář.</p>
+<ul style="margin:.7em 0;padding-inline-start:1.4em">
+  <li><strong>Otevření aplikace</strong> (jednou denně): čas otevření, verze aplikace, typ zařízení a náhodné číslo vytvořené při instalaci</li>
+  <li><strong>Záznamy o používání</strong>: datum instalace, počet otevření, které funkce a obrazovky (včetně nákupní) byly použity a kolikrát, verze systému a nastavení jazyka a oblasti</li>
+  <li><strong>Záznamy o chybách</strong>: technické údaje při zamrznutí nebo pádu aplikace, typ zařízení, verze aplikace a systému</li>
+  <li><strong>Zpětná vazba, kterou pošlete</strong>: váš text, přiložené fotky, jméno a e-mail pro odpověď (jen pokud je vyplníte), verze aplikace a systému, typ zařízení a jazyk. Odesílá se, jen když klepnete na Odeslat.</li>
+  <li><strong>Dárky a kupony</strong> (jen pokud je aplikace nabízí a použijete je): kód dárku nebo kuponu a číslo transakce App Store</li>
+</ul>
+<p style="margin:.7em 0">Ve verzích, které mají v nastavení aplikace obrazovku „Kde jsou moje data“, můžete záznamy o používání a chybách zastavit vypnutím volby „Posílat data pro vylepšení aplikace“. Otevření aplikace se odesílá i nadále.</p>
+<p style="margin:.7em 0">Náhodné číslo se po přeinstalování aplikace změní. Uchovává se také anonymní číslo, které Apple připojuje při ukládání do iCloudu; umožňuje propojit zpětnou vazbu od téže osoby, ale neprozradí vaše jméno ani účet Apple.</p>
+<p style="margin:.7em 0">To, co v aplikaci vytvoříte, není součástí automaticky odesílaných záznamů. Tyto informace se nepoužívají k reklamě ani sledování a neprodávají se ani nepředávají jiným společnostem.</p>
+<p style="margin:.7em 0">Záznamy o otevření aplikace, o používání a o chybách se po 2 letech mažou.</p>
+<p style="margin:.7em 0">Odeslaná zpětná vazba se uchovává, dokud nepožádáte o její smazání. Napište na kontakt uvedený v těchto zásadách.</p>
+<p style="margin:.7em 0">Tento web počítá návštěvy bez souborů cookie (GoatCounter). Odkaz, ze kterého jste přišli, zemi a typ prohlížeče vidíme jen jako souhrnné počty a IP adresy se neukládají.</p>
+<!--/leeokit:privacy--></section>
 
-  <section class="card">
-    <h3>1. Jaké informace shromažďujeme</h3>
-    <p>Jako vývojář neshromažďujeme žádné osobní informace, například vaše jméno, kontaktní údaje, polohu nebo obsah poznámek.
-    Jediná data, která opouštějí vaše zařízení, jsou uvedena níže v části „3. Anonymní statistiky používání“.</p>
+<section class="card">
+    <h3>Informace uložené ve vašem zařízení</h3>
+    <p>Všechno zůstává jen v tomto zařízení a nikdy se neposílá do iCloudu ani na server. Když aplikaci smažeš, smažou se i záznamy.</p>
 
-    <h3>2. Informace uložené ve vašem zařízení</h3>
-    <p>Poznámky, které zadáte (typ, hodnota, štítek, čas vytvoření a čas vypršení), se uchovávají jen v soukromém úložišti aplikace ve vašem zařízení,
-    sdíleném mezi aplikací a jejím widgetem. Nikdy se neodesílají nám ani nikomu jinému.</p>
-    <ul>
-      <li>Každá poznámka se po vámi zvolené době (1, 8 nebo 24 hodin) automaticky a trvale smaže.</li>
-      <li>Libovolnou poznámku můžete okamžitě smazat přejetím.</li>
-      <li>Smazáním aplikace se smažou všechny její poznámky.</li>
-    </ul>
-    <p>Aplikace si také zaznamenává, kdy byla poprvé nainstalována a kolikrát byla otevřena. Tyto hodnoty slouží anonymním statistikám používání níže a smazáním aplikace se odstraní.</p>
-    <p>Pokud máte zapnuté zálohování zařízení, může iOS zahrnout data aplikace do zálohy, což se řídí zásadami ochrany soukromí společnosti Apple.</p>
-
-    <h3>3. Anonymní statistiky používání</h3>
-    <p>Aby bylo možné zjistit, kolik lidí aplikaci používá, a opravovat pády, odesílá Externalize následující anonymní statistiky do iCloudu (CloudKit) společnosti Apple, kde je může číst jen vývojář:</p>
-    <ul>
-      <li>náhodné ID vytvořené při instalaci aplikace (není propojeno s vámi, vaším Apple ID, zařízením ani jinými aplikacemi; po přeinstalaci se změní)</li>
-      <li>verze aplikace, verze iOS a nastavení oblasti a jazyka</li>
-      <li>kolikrát a v které dny byla aplikace otevřena, datum instalace a počet dní od instalace</li>
-      <li>hlášení o pádech a zamrznutích (verze aplikace, verze iOS, typ zařízení a technické podrobnosti pádu)</li>
-    </ul>
-    <p>Neobsahují se jméno, kontaktní údaje, poloha ani obsah poznámek. Statistiky se odesílají, jen pokud jste přihlášeni k iCloudu.</p>
-
-    <h3>4. Siri a Zkratky</h3>
+    <h3>Siri a Zkratky</h3>
     <p>Když ukládáte poznámku přes Siri nebo Zkratky, rozpoznávání řeči zajišťuje Apple. Externalize získá jen výsledný text
     a uloží ho ve vašem zařízení. Zacházení Siri s daty se řídí
     <a href="https://www.apple.com/legal/privacy/">zásadami ochrany soukromí společnosti Apple</a>.</p>
 
-    <h3>5. Schránka</h3>
-    <p>Aplikace zapíše hodnotu do schránky jen tehdy, když klepnete na poznámku. Vaši schránku nikdy nečte.</p>
-
-    <h3>6. Třetí strany a sledování</h3>
+    <h3>Třetí strany a sledování</h3>
     <p>Nepoužíváme reklamu, analytiku třetích stran, sledování ani sady SDK třetích stran. Anonymní statistiky a hlášení o pádech odesílá do iCloudu společnosti Apple knihovna LeeoKit, kterou vývojář napsal sám,
     a žádné informace nikdy nesdílíme ani neprodáváme. Nesledujeme vás.</p>
 
-    <h3>7. Soukromí dětí</h3>
-    <p>Protože Externalize neshromažďuje osobní údaje od nikoho, neshromažďuje je ani od dětí. Anonymní statistiky nelze vysledovat k žádné osobě.</p>
-
-    <h3>8. Změny těchto zásad</h3>
+    <h3>Změny těchto zásad</h3>
     <p>Pokud se tyto zásady změní, zveřejníme na této stránce novou verzi a datum, od kterého platí.</p>
 
-    <h3>9. Kontakt</h3>
+    <h3>Kontakt</h3>
     <p>S dotazy k ochraně soukromí pište na <a href="mailto:leeo@kakao.com">leeo@kakao.com</a> nebo založte <a href="https://github.com/M1zz/Externalize/issues/new">issue na GitHubu</a>.</p>
   </section>
 

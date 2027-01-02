@@ -9,7 +9,7 @@
   <meta name="theme-color" content="#0a0d0f" media="(prefers-color-scheme: dark)">
   <meta name="apple-itunes-app" content="app-id=6813393019">
   <link rel="canonical" href="https://m1zz.github.io/Externalize/es/">
-  <link rel="alternate" hreflang="ko" href="https://m1zz.github.io/Externalize/">
+  <link rel="alternate" hreflang="ko" href="https://m1zz.github.io/Externalize/ko/">
   <link rel="alternate" hreflang="en" href="https://m1zz.github.io/Externalize/en/">
   <link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/Externalize/zh-Hans/">
   <link rel="alternate" hreflang="zh-Hant" href="https://m1zz.github.io/Externalize/zh-Hant/">
@@ -32,7 +32,7 @@
   <link rel="alternate" hreflang="pl" href="https://m1zz.github.io/Externalize/pl/">
   <link rel="alternate" hreflang="sv" href="https://m1zz.github.io/Externalize/sv/">
   <link rel="alternate" hreflang="tr" href="https://m1zz.github.io/Externalize/tr/">
-  <link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/Externalize/">
+  <link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/Externalize/en/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Externalize: anótalo ahora, resuélvelo esta noche">
   <meta property="og:description" content="Lo que se te pase por la cabeza, anótalo en pocas palabras y olvídate. Por la noche, cada cosa tiene su final: hacerla, programarla o descartarla.">
@@ -124,7 +124,6 @@
 <details><summary>¿Puedo cambiar o desactivar el aviso de la noche?</summary><p>Toca el engranaje de arriba a la derecha ▸ Aviso de la noche para cambiar la hora o desactivarlo. Por defecto es a las 21:00 y no suena los días en que no queda nada.</p></details>
 <details><summary>No me llegan notificaciones.</summary><p>Si los ajustes de Externalize indican que las notificaciones están desactivadas, toca el botón que aparece para activarlas en los Ajustes del iPhone. Los días sin nada pendiente no hay aviso de la noche, y es lo normal.</p></details>
 <details><summary>¿Cómo vuelve algo que he programado?</summary><p>Te llega una notificación a la hora elegida. Mantenla pulsada para elegir «Hecho», «Mañana por la mañana» o «Descartar». Si no haces nada, vuelve a «En tu cabeza» y lo resuelves la próxima vez.</p></details>
-<details><summary>¿Puedo recuperar algo que marqué como hecho o descarté?</summary><p>No. Lo resuelto sale de la lista y no hay archivo. Si aún dudas, elige una hora en lugar de descartarlo.</p></details>
 <details><summary>¿Lo anotado pasa a un iPhone nuevo?</summary><p>No. Todo se queda en este dispositivo y nunca se envía a iCloud ni a un servidor. Si borras la app, se borra también.</p></details>
 <details><summary>¿En qué dispositivos funciona?</summary><p>En iPhone con iOS 17 o posterior.</p></details></div>
       <p class="contact">¿Dudas o un error? Escribe a <a href="mailto:leeo@kakao.com">leeo@kakao.com</a>. Si nos dices tu modelo de iPhone y la versión de iOS, lo revisaremos antes.</p>
@@ -137,7 +136,7 @@
   </main>
 
   <footer>
-    <nav id="languages" class="langs" aria-label="Idioma"><a href="../" hreflang="ko" lang="ko">한국어</a>
+    <nav id="languages" class="langs" aria-label="Idioma"><a href="../ko/" hreflang="ko" lang="ko">한국어</a>
 <a href="../en/" hreflang="en" lang="en">English</a>
 <a href="../zh-Hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
 <a href="../zh-Hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
@@ -171,6 +170,8 @@
     document.querySelectorAll(".langs a").forEach(a => a.addEventListener("click", () => {
       try { localStorage.setItem("sitegen-lang", a.hreflang) } catch (e) {}
     }));
+    const ct = new URLSearchParams(location.search).get("ct");   // 홍보 글에서 왔으면 그 글의 꼬리표를 App Store 까지
+    if (/^[a-z0-9-]{1,40}$/.test(ct)) document.querySelectorAll('a[href*="ct=web-landing"]').forEach(a => a.href = a.href.replace("ct=web-landing", "ct=" + ct));
   </script>
   <script src="../demo.js"></script>
 </body>

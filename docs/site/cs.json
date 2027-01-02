@@ -139,10 +139,6 @@
         "a": "Ve zvolený čas přijde oznámení. Podrž ho a rovnou vyber „Hotovo“, „Zítra ráno“ nebo „Zahodit“. Když neuděláš nic, vrátí se do „V hlavě“ a vyřešíš ji příště."
       },
       {
-        "q": "Dá se vrátit věc označená jako hotová nebo zahozená?",
-        "a": "Ne. Vyřešené věci zmizí ze seznamu a archiv neexistuje. Pokud si nejsi jistý, zvol raději čas než zahodit."
-      },
-      {
         "q": "Přenesou se záznamy na nový iPhone?",
         "a": "Ne. Všechno zůstává jen v tomto zařízení a nikdy se neposílá do iCloudu ani na server. Když aplikaci smažeš, smažou se i záznamy."
       },

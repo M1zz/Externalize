@@ -139,10 +139,6 @@
         "a": "Du får en notis vid tiden du valde. Håll fingret på den för att direkt välja ”Klart”, ”I morgon bitti” eller ”Släng det”. Gör du ingenting hamnar den i ”I huvudet” igen och du avgör den nästa gång."
       },
       {
-        "q": "Kan jag få tillbaka något jag markerat som klart eller slängt?",
-        "a": "Nej. Avgjorda saker försvinner från listan och det finns inget arkiv. Är du osäker, välj hellre en tid än att slänga."
-      },
-      {
         "q": "Följer mina saker med till en ny iPhone?",
         "a": "Nej. Allt stannar på den här enheten och skickas aldrig till iCloud eller en server. Raderar du appen försvinner det också."
       },

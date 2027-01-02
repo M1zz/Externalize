@@ -1371,6 +1371,10 @@ https://m1zz.github.io/Externalize/tr/
 
 https://m1zz.github.io/Externalize/tr/privacy.html
 
+## 카테고리
+
+생산성
+
 ## 연령 등급
 
 <!-- 내용 문항이 전부 '해당 없음' 인 앱이면 아래 주석을 풀어라.

@@ -139,10 +139,6 @@
         "a": "Te llega una notificación a la hora elegida. Mantenla pulsada para elegir «Hecho», «Mañana por la mañana» o «Descartar». Si no haces nada, vuelve a «En tu cabeza» y lo resuelves la próxima vez."
       },
       {
-        "q": "¿Puedo recuperar algo que marqué como hecho o descarté?",
-        "a": "No. Lo resuelto sale de la lista y no hay archivo. Si aún dudas, elige una hora en lugar de descartarlo."
-      },
-      {
         "q": "¿Lo anotado pasa a un iPhone nuevo?",
         "a": "No. Todo se queda en este dispositivo y nunca se envía a iCloud ni a un servidor. Si borras la app, se borra también."
       },

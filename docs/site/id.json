@@ -139,10 +139,6 @@
         "a": "Notifikasi muncul di waktu yang kamu pilih. Sentuh dan tahan untuk langsung pilih “Selesai”, “Besok pagi”, atau “Buang”. Kalau dibiarkan, hal itu kembali ke “Di pikiranmu” dan dibereskan di sesi berikutnya."
       },
       {
-        "q": "Bisa mengembalikan yang sudah ditandai selesai atau dibuang?",
-        "a": "Nggak bisa. Yang sudah dibereskan hilang dari daftar dan tidak ada arsip. Kalau masih ragu, pilih waktu saja daripada membuangnya."
-      },
-      {
         "q": "Kalau ganti HP, catatannya ikut pindah?",
         "a": "Nggak. Semua tersimpan di perangkat ini saja dan tidak pernah dikirim ke iCloud atau server. Kalau aplikasi dihapus, catatannya ikut terhapus."
       },

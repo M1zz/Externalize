@@ -9,7 +9,7 @@
   <meta name="theme-color" content="#0a0d0f" media="(prefers-color-scheme: dark)">
   <meta name="apple-itunes-app" content="app-id=6813393019">
   <link rel="canonical" href="https://m1zz.github.io/Externalize/id/">
-  <link rel="alternate" hreflang="ko" href="https://m1zz.github.io/Externalize/">
+  <link rel="alternate" hreflang="ko" href="https://m1zz.github.io/Externalize/ko/">
   <link rel="alternate" hreflang="en" href="https://m1zz.github.io/Externalize/en/">
   <link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/Externalize/zh-Hans/">
   <link rel="alternate" hreflang="zh-Hant" href="https://m1zz.github.io/Externalize/zh-Hant/">
@@ -32,7 +32,7 @@
   <link rel="alternate" hreflang="pl" href="https://m1zz.github.io/Externalize/pl/">
   <link rel="alternate" hreflang="sv" href="https://m1zz.github.io/Externalize/sv/">
   <link rel="alternate" hreflang="tr" href="https://m1zz.github.io/Externalize/tr/">
-  <link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/Externalize/">
+  <link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/Externalize/en/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Externalize: catat sekarang, beresin nanti malam">
   <meta property="og:description" content="Apa pun yang tiba-tiba terlintas, catat beberapa kata lalu lepaskan. Malamnya, tiap hal dapat akhir: kerjakan, jadwalkan, atau buang. Semua gratis.">
@@ -124,7 +124,6 @@
 <details><summary>Bisa ubah jam atau mematikan pengingat malam?</summary><p>Ketuk ikon roda gigi di kanan atas ▸ Pengingat malam untuk mengubah jam atau mematikannya. Bawaannya jam 21.00, dan di hari tanpa sisa, pengingat tidak muncul.</p></details>
 <details><summary>Notifikasi nggak masuk.</summary><p>Kalau pengaturan Externalize bilang notifikasi mati, ketuk tombol di situ untuk menyalakannya di Pengaturan iPhone. Di hari tanpa sisa, pengingat malam memang tidak muncul.</p></details>
 <details><summary>Bagaimana hal yang dijadwalkan kembali?</summary><p>Notifikasi muncul di waktu yang kamu pilih. Sentuh dan tahan untuk langsung pilih “Selesai”, “Besok pagi”, atau “Buang”. Kalau dibiarkan, hal itu kembali ke “Di pikiranmu” dan dibereskan di sesi berikutnya.</p></details>
-<details><summary>Bisa mengembalikan yang sudah ditandai selesai atau dibuang?</summary><p>Nggak bisa. Yang sudah dibereskan hilang dari daftar dan tidak ada arsip. Kalau masih ragu, pilih waktu saja daripada membuangnya.</p></details>
 <details><summary>Kalau ganti HP, catatannya ikut pindah?</summary><p>Nggak. Semua tersimpan di perangkat ini saja dan tidak pernah dikirim ke iCloud atau server. Kalau aplikasi dihapus, catatannya ikut terhapus.</p></details>
 <details><summary>Bisa dipakai di perangkat apa?</summary><p>iPhone dengan iOS 17 atau lebih baru.</p></details></div>
       <p class="contact">Ada pertanyaan atau menemukan bug? Kirim email ke <a href="mailto:leeo@kakao.com">leeo@kakao.com</a>. Sertakan model iPhone dan versi iOS supaya bisa kami cek lebih cepat.</p>
@@ -137,7 +136,7 @@
   </main>
 
   <footer>
-    <nav id="languages" class="langs" aria-label="Bahasa"><a href="../" hreflang="ko" lang="ko">한국어</a>
+    <nav id="languages" class="langs" aria-label="Bahasa"><a href="../ko/" hreflang="ko" lang="ko">한국어</a>
 <a href="../en/" hreflang="en" lang="en">English</a>
 <a href="../zh-Hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
 <a href="../zh-Hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
@@ -171,6 +170,8 @@
     document.querySelectorAll(".langs a").forEach(a => a.addEventListener("click", () => {
       try { localStorage.setItem("sitegen-lang", a.hreflang) } catch (e) {}
     }));
+    const ct = new URLSearchParams(location.search).get("ct");   // 홍보 글에서 왔으면 그 글의 꼬리표를 App Store 까지
+    if (/^[a-z0-9-]{1,40}$/.test(ct)) document.querySelectorAll('a[href*="ct=web-landing"]').forEach(a => a.href = a.href.replace("ct=web-landing", "ct=" + ct));
   </script>
   <script src="../demo.js"></script>
 </body>

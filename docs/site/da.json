@@ -139,10 +139,6 @@
         "a": "Du får en notifikation på det valgte tidspunkt. Hold fingeren på den for straks at vælge ”Færdig”, ”I morgen tidlig” eller ”Drop det”. Gør du ingenting, ryger den tilbage i ”I dine tanker”, og du afgør den næste gang."
       },
       {
-        "q": "Kan jeg hente noget tilbage, som jeg har markeret som færdigt eller droppet?",
-        "a": "Nej. Afgjorte ting forsvinder fra listen, og der er intet arkiv. Er du i tvivl, så vælg hellere et tidspunkt end at droppe det."
-      },
-      {
         "q": "Følger mine ting med til en ny iPhone?",
         "a": "Nej. Alt bliver på denne enhed og sendes aldrig til iCloud eller en server. Sletter du appen, forsvinder det også."
       },

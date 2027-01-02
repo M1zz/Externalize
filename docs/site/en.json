@@ -139,10 +139,6 @@
         "a": "You get a notification at the time you picked. Touch and hold it to choose Done, Tomorrow morning or Drop it. If you do nothing, it goes back to On your mind and you settle it next time."
       },
       {
-        "q": "Can I bring back something I marked Done or dropped?",
-        "a": "No. Settled items are removed from the list, and there's no archive. If you aren't sure yet, pick a time instead of dropping it."
-      },
-      {
         "q": "Will my items move to a new phone?",
         "a": "No. Everything stays on this device and is never sent to iCloud or a server. Deleting the app deletes it too."
       },

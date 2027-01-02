@@ -139,10 +139,6 @@
         "a": "Valitsemanasi aikana tulee ilmoitus. Pidä sitä painettuna ja valitse heti ”Valmis”, ”Huomenna aamulla” tai ”Hylkää”. Jos et tee mitään, asia palaa kohtaan ”Mielessä” ja päätät siitä seuraavalla kerralla."
       },
       {
-        "q": "Saako valmiiksi merkityn tai hylätyn asian takaisin?",
-        "a": "Ei. Päätetyt asiat poistuvat listalta, eikä arkistoa ole. Jos et ole varma, valitse mieluummin aika kuin hylkää."
-      },
-      {
         "q": "Siirtyvätkö kirjaukset uuteen iPhoneen?",
         "a": "Eivät. Kaikki pysyy tässä laitteessa eikä koskaan lähde iCloudiin tai palvelimelle. Kun poistat sovelluksen, kirjauksetkin poistuvat."
       },

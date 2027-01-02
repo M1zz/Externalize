@@ -9,7 +9,7 @@
   <meta name="theme-color" content="#0a0d0f" media="(prefers-color-scheme: dark)">
   <meta name="apple-itunes-app" content="app-id=6813393019">
   <link rel="canonical" href="https://m1zz.github.io/Externalize/fr/">
-  <link rel="alternate" hreflang="ko" href="https://m1zz.github.io/Externalize/">
+  <link rel="alternate" hreflang="ko" href="https://m1zz.github.io/Externalize/ko/">
   <link rel="alternate" hreflang="en" href="https://m1zz.github.io/Externalize/en/">
   <link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/Externalize/zh-Hans/">
   <link rel="alternate" hreflang="zh-Hant" href="https://m1zz.github.io/Externalize/zh-Hant/">
@@ -32,7 +32,7 @@
   <link rel="alternate" hreflang="pl" href="https://m1zz.github.io/Externalize/pl/">
   <link rel="alternate" hreflang="sv" href="https://m1zz.github.io/Externalize/sv/">
   <link rel="alternate" hreflang="tr" href="https://m1zz.github.io/Externalize/tr/">
-  <link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/Externalize/">
+  <link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/Externalize/en/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Externalize : notez-le, réglez-le ce soir">
   <meta property="og:description" content="Ce qui vous passe par la tête, notez-le en quelques mots. Le soir, chaque élément trouve une issue : le faire, le planifier ou l’abandonner.">
@@ -124,7 +124,6 @@
 <details><summary>Puis-je changer ou désactiver le rappel du soir ?</summary><p>Touchez la roue dentée en haut à droite ▸ Rappel du soir pour changer l’heure ou le désactiver. Il est réglé sur 21 h et reste muet les jours où rien n’est en attente.</p></details>
 <details><summary>Je ne reçois pas de notifications.</summary><p>Si les réglages d’Externalize indiquent que les notifications sont désactivées, touchez le bouton affiché pour les activer dans les Réglages de l’iPhone. Les jours où rien n’est en attente, il n’y a pas de rappel du soir : c’est normal.</p></details>
 <details><summary>Comment revient un élément planifié ?</summary><p>Une notification arrive à l’heure choisie. Maintenez-la pour choisir directement « Fait », « Demain matin » ou « Abandonner ». Sans réponse, il retourne dans « En tête » et vous le réglez la fois suivante.</p></details>
-<details><summary>Puis-je récupérer un élément fait ou abandonné ?</summary><p>Non. Les éléments réglés quittent la liste et il n’y a pas d’archive. En cas de doute, choisissez une heure plutôt que d’abandonner.</p></details>
 <details><summary>Mes notes me suivent-elles sur un nouvel iPhone ?</summary><p>Non. Tout reste sur cet appareil et n’est jamais envoyé vers iCloud ni vers un serveur. Supprimer l’app supprime aussi les notes.</p></details>
 <details><summary>Sur quels appareils fonctionne-t-elle ?</summary><p>Sur iPhone, avec iOS 17 ou version ultérieure.</p></details></div>
       <p class="contact">Une question ou un bug ? Écrivez à <a href="mailto:leeo@kakao.com">leeo@kakao.com</a>. Indiquer votre modèle d’iPhone et la version d’iOS nous aide à regarder plus vite.</p>
@@ -137,7 +136,7 @@
   </main>
 
   <footer>
-    <nav id="languages" class="langs" aria-label="Langue"><a href="../" hreflang="ko" lang="ko">한국어</a>
+    <nav id="languages" class="langs" aria-label="Langue"><a href="../ko/" hreflang="ko" lang="ko">한국어</a>
 <a href="../en/" hreflang="en" lang="en">English</a>
 <a href="../zh-Hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
 <a href="../zh-Hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
@@ -171,6 +170,8 @@
     document.querySelectorAll(".langs a").forEach(a => a.addEventListener("click", () => {
       try { localStorage.setItem("sitegen-lang", a.hreflang) } catch (e) {}
     }));
+    const ct = new URLSearchParams(location.search).get("ct");   // 홍보 글에서 왔으면 그 글의 꼬리표를 App Store 까지
+    if (/^[a-z0-9-]{1,40}$/.test(ct)) document.querySelectorAll('a[href*="ct=web-landing"]').forEach(a => a.href = a.href.replace("ct=web-landing", "ct=" + ct));
   </script>
   <script src="../demo.js"></script>
 </body>

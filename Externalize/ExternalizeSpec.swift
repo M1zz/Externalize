@@ -35,6 +35,9 @@ enum ExternalizeSpec: LeeoAppSpec {
     /// 백업 금고가 함께 떠 두는 공유 저장소 (위젯과 나누는 메모).
     static let appGroups = ["group.com.devkoan.externalize"]
 
+    /// 적은 내용은 이 기기에만 둔다 — 스토어 글과 개인정보처리방침이 그렇게 약속한다.
+    static let vaultUsesICloud = false
+
     /// 팁(개발자 응원하기) — 결제 계약이 없는 무료 앱이라 혼자 돈다. 앱을 열 때 `startStandalone()` (ExternalizeApp).
     /// 상품은 작은 것부터. 소모성이고 기능을 열지 않는다. App Store Connect 에 아직 없으면 줄·카드가 서지 않는다.
     @MainActor static let tipJar = LeeoTipJar(config: LeeoTipJarConfig(productIDs: [

@@ -9,7 +9,7 @@
   <meta name="theme-color" content="#0a0d0f" media="(prefers-color-scheme: dark)">
   <meta name="apple-itunes-app" content="app-id=6813393019">
   <link rel="canonical" href="https://m1zz.github.io/Externalize/th/">
-  <link rel="alternate" hreflang="ko" href="https://m1zz.github.io/Externalize/">
+  <link rel="alternate" hreflang="ko" href="https://m1zz.github.io/Externalize/ko/">
   <link rel="alternate" hreflang="en" href="https://m1zz.github.io/Externalize/en/">
   <link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/Externalize/zh-Hans/">
   <link rel="alternate" hreflang="zh-Hant" href="https://m1zz.github.io/Externalize/zh-Hant/">
@@ -32,7 +32,7 @@
   <link rel="alternate" hreflang="pl" href="https://m1zz.github.io/Externalize/pl/">
   <link rel="alternate" hreflang="sv" href="https://m1zz.github.io/Externalize/sv/">
   <link rel="alternate" hreflang="tr" href="https://m1zz.github.io/Externalize/tr/">
-  <link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/Externalize/">
+  <link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/Externalize/en/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Externalize: นึกได้ก็จด ตกเย็นค่อยสะสาง">
   <meta property="og:description" content="เรื่องที่ผุดขึ้นมาในหัว จดไว้สั้นๆ แล้ววางลงได้เลย ตอนเย็นค่อยจัดการทีละเรื่อง ทำเลย กำหนดเวลา หรือทิ้งไป ทุกฟีเจอร์ใช้ฟรี">
@@ -124,7 +124,6 @@
 <details><summary>อยากเปลี่ยนเวลาหรือปิดแจ้งเตือนตอนเย็น</summary><p>แตะรูปเฟืองมุมขวาบน ▸ แจ้งเตือนตอนเย็น เพื่อเปลี่ยนเวลาหรือปิด ค่าเริ่มต้นคือ 21:00 น. และวันที่ไม่มีเรื่องค้างจะไม่เตือน</p></details>
 <details><summary>ไม่ได้รับการแจ้งเตือน</summary><p>ถ้าในการตั้งค่าของ Externalize บอกว่าการแจ้งเตือนปิดอยู่ ให้แตะปุ่มตรงนั้นเพื่อไปเปิดในการตั้งค่าของ iPhone ส่วนวันที่ไม่มีเรื่องค้าง การไม่มีแจ้งเตือนตอนเย็นถือเป็นเรื่องปกติ</p></details>
 <details><summary>เรื่องที่กำหนดเวลาไว้จะกลับมายังไง</summary><p>จะมีการแจ้งเตือนตามเวลาที่เลือก แตะค้างที่การแจ้งเตือนเพื่อเลือก “เสร็จแล้ว” “พรุ่งนี้เช้า” หรือ “ทิ้งไป” ได้เลย ถ้าไม่เลือกอะไร เรื่องนั้นจะกลับไปอยู่ใน “ที่ค้างอยู่ในหัว” แล้วค่อยจัดการรอบหน้า</p></details>
-<details><summary>เรื่องที่กดเสร็จแล้วหรือทิ้งไป เอากลับมาได้ไหม</summary><p>ไม่ได้ เรื่องที่จบแล้วจะหายไปจากลิสต์และไม่มีที่เก็บถาวร ถ้ายังไม่แน่ใจ ให้กำหนดเวลาไว้ก่อนแทนการทิ้ง</p></details>
 <details><summary>เปลี่ยนเครื่องแล้วข้อมูลจะย้ายไปด้วยไหม</summary><p>ไม่ย้าย ทุกอย่างเก็บอยู่ในอุปกรณ์นี้เท่านั้น ไม่ส่งไป iCloud หรือเซิร์ฟเวอร์ ถ้าลบแอป ข้อมูลก็จะถูกลบไปด้วย</p></details>
 <details><summary>ใช้กับอุปกรณ์ไหนได้บ้าง</summary><p>iPhone ที่ใช้ iOS 17 ขึ้นไป</p></details></div>
       <p class="contact">มีคำถามหรือเจอข้อผิดพลาด ส่งอีเมลมาที่ <a href="mailto:leeo@kakao.com">leeo@kakao.com</a> ได้เลย ถ้าบอกรุ่น iPhone และเวอร์ชัน iOS มาด้วย จะช่วยให้ตรวจสอบได้เร็วขึ้น</p>
@@ -137,7 +136,7 @@
   </main>
 
   <footer>
-    <nav id="languages" class="langs" aria-label="ภาษา"><a href="../" hreflang="ko" lang="ko">한국어</a>
+    <nav id="languages" class="langs" aria-label="ภาษา"><a href="../ko/" hreflang="ko" lang="ko">한국어</a>
 <a href="../en/" hreflang="en" lang="en">English</a>
 <a href="../zh-Hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
 <a href="../zh-Hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
@@ -171,6 +170,8 @@
     document.querySelectorAll(".langs a").forEach(a => a.addEventListener("click", () => {
       try { localStorage.setItem("sitegen-lang", a.hreflang) } catch (e) {}
     }));
+    const ct = new URLSearchParams(location.search).get("ct");   // 홍보 글에서 왔으면 그 글의 꼬리표를 App Store 까지
+    if (/^[a-z0-9-]{1,40}$/.test(ct)) document.querySelectorAll('a[href*="ct=web-landing"]').forEach(a => a.href = a.href.replace("ct=web-landing", "ct=" + ct));
   </script>
   <script src="../demo.js"></script>
 </body>

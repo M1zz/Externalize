@@ -139,10 +139,6 @@
         "a": "Đến giờ đã chọn bạn sẽ nhận thông báo. Chạm và giữ thông báo để chọn ngay “Xong”, “Sáng mai” hoặc “Bỏ đi”. Nếu không chọn gì, việc đó quay về “Đang trong đầu” và bạn giải quyết ở lần sau."
       },
       {
-        "q": "Việc đã bấm Xong hoặc Bỏ đi có lấy lại được không?",
-        "a": "Không. Việc đã giải quyết sẽ biến khỏi danh sách và không có kho lưu trữ. Nếu còn phân vân, hãy hẹn giờ thay vì bỏ đi."
-      },
-      {
         "q": "Đổi điện thoại thì dữ liệu có chuyển theo không?",
         "a": "Không. Mọi thứ chỉ lưu trên thiết bị này, không gửi lên iCloud hay máy chủ. Xóa ứng dụng thì dữ liệu cũng bị xóa."
       },

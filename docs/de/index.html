@@ -9,7 +9,7 @@
   <meta name="theme-color" content="#0a0d0f" media="(prefers-color-scheme: dark)">
   <meta name="apple-itunes-app" content="app-id=6813393019">
   <link rel="canonical" href="https://m1zz.github.io/Externalize/de/">
-  <link rel="alternate" hreflang="ko" href="https://m1zz.github.io/Externalize/">
+  <link rel="alternate" hreflang="ko" href="https://m1zz.github.io/Externalize/ko/">
   <link rel="alternate" hreflang="en" href="https://m1zz.github.io/Externalize/en/">
   <link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/Externalize/zh-Hans/">
   <link rel="alternate" hreflang="zh-Hant" href="https://m1zz.github.io/Externalize/zh-Hant/">
@@ -32,7 +32,7 @@
   <link rel="alternate" hreflang="pl" href="https://m1zz.github.io/Externalize/pl/">
   <link rel="alternate" hreflang="sv" href="https://m1zz.github.io/Externalize/sv/">
   <link rel="alternate" hreflang="tr" href="https://m1zz.github.io/Externalize/tr/">
-  <link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/Externalize/">
+  <link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/Externalize/en/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Externalize: Jetzt notieren, heute Abend abschließen">
   <meta property="og:description" content="Was dir durch den Kopf geht, notierst du in ein paar Worten und lässt es los. Abends bekommt jeder Punkt ein Ende: erledigen, planen oder verwerfen.">
@@ -124,7 +124,6 @@
 <details><summary>Kann ich die Abenderinnerung ändern oder ausschalten?</summary><p>Tippe oben rechts auf das Zahnrad ▸ Abenderinnerung, um die Uhrzeit zu ändern oder sie auszuschalten. Standard ist 21 Uhr, und an Tagen ohne offene Punkte bleibt sie still.</p></details>
 <details><summary>Ich bekomme keine Mitteilungen.</summary><p>Wenn die Einstellungen von Externalize melden, dass Mitteilungen aus sind, tippe dort auf die Taste und schalte sie in den iPhone-Einstellungen ein. An Tagen ohne offene Punkte kommt keine Abenderinnerung, das ist normal.</p></details>
 <details><summary>Wie kommt ein geplanter Punkt zurück?</summary><p>Zur gewählten Zeit kommt eine Mitteilung. Halte sie gedrückt, um direkt „Erledigt“, „Morgen früh“ oder „Verwerfen“ zu wählen. Tust du nichts, landet er wieder unter „Im Kopf“ und du entscheidest beim nächsten Abschluss.</p></details>
-<details><summary>Kann ich etwas zurückholen, das ich erledigt oder verworfen habe?</summary><p>Nein. Abgeschlossene Punkte verschwinden aus der Liste, ein Archiv gibt es nicht. Wenn du unsicher bist, wähle lieber eine Zeit, statt zu verwerfen.</p></details>
 <details><summary>Nehme ich meine Punkte auf ein neues iPhone mit?</summary><p>Nein. Alles bleibt auf diesem Gerät und wird weder an iCloud noch an einen Server geschickt. Löschst du die App, ist es mit weg.</p></details>
 <details><summary>Auf welchen Geräten läuft die App?</summary><p>Auf dem iPhone ab iOS 17.</p></details></div>
       <p class="contact">Fragen oder einen Fehler gefunden? Schreib an <a href="mailto:leeo@kakao.com">leeo@kakao.com</a>. Mit iPhone-Modell und iOS-Version können wir schneller nachsehen.</p>
@@ -137,7 +136,7 @@
   </main>
 
   <footer>
-    <nav id="languages" class="langs" aria-label="Sprache"><a href="../" hreflang="ko" lang="ko">한국어</a>
+    <nav id="languages" class="langs" aria-label="Sprache"><a href="../ko/" hreflang="ko" lang="ko">한국어</a>
 <a href="../en/" hreflang="en" lang="en">English</a>
 <a href="../zh-Hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
 <a href="../zh-Hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
@@ -171,6 +170,8 @@
     document.querySelectorAll(".langs a").forEach(a => a.addEventListener("click", () => {
       try { localStorage.setItem("sitegen-lang", a.hreflang) } catch (e) {}
     }));
+    const ct = new URLSearchParams(location.search).get("ct");   // 홍보 글에서 왔으면 그 글의 꼬리표를 App Store 까지
+    if (/^[a-z0-9-]{1,40}$/.test(ct)) document.querySelectorAll('a[href*="ct=web-landing"]').forEach(a => a.href = a.href.replace("ct=web-landing", "ct=" + ct));
   </script>
   <script src="../demo.js"></script>
 </body>

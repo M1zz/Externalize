@@ -9,7 +9,7 @@
   <meta name="theme-color" content="#0a0d0f" media="(prefers-color-scheme: dark)">
   <meta name="apple-itunes-app" content="app-id=6813393019">
   <link rel="canonical" href="https://m1zz.github.io/Externalize/zh-Hans/">
-  <link rel="alternate" hreflang="ko" href="https://m1zz.github.io/Externalize/">
+  <link rel="alternate" hreflang="ko" href="https://m1zz.github.io/Externalize/ko/">
   <link rel="alternate" hreflang="en" href="https://m1zz.github.io/Externalize/en/">
   <link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/Externalize/zh-Hans/">
   <link rel="alternate" hreflang="zh-Hant" href="https://m1zz.github.io/Externalize/zh-Hant/">
@@ -32,7 +32,7 @@
   <link rel="alternate" hreflang="pl" href="https://m1zz.github.io/Externalize/pl/">
   <link rel="alternate" hreflang="sv" href="https://m1zz.github.io/Externalize/sv/">
   <link rel="alternate" hreflang="tr" href="https://m1zz.github.io/Externalize/tr/">
-  <link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/Externalize/">
+  <link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/Externalize/en/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Externalize：想到就记，晚上了结">
   <meta property="og:description" content="突然想起要做的事，写几个字就放心忘掉。晚上逐项了结：现在做、定个时间，或者不做了。所有功能免费。">
@@ -124,7 +124,6 @@
 <details><summary>想更改或关闭晚间提醒。</summary><p>轻点右上角的齿轮 ▸ 晚间提醒，可以更改时间或关闭。默认是晚上 9 点，没有剩余事项的日子不会提醒。</p></details>
 <details><summary>收不到通知。</summary><p>如果 Externalize 的设置里提示通知已关闭，轻点那里的按钮，到 iPhone 设置中打开通知。没有剩余事项的日子本来就不会有晚间提醒。</p></details>
 <details><summary>定了时间的事会怎样回来？</summary><p>到了你定的时间会收到通知。长按通知可以直接选“完成”“明早”或“不做了”。如果什么都不选，它会回到“脑子里的事”，下次了结时再处理。</p></details>
-<details><summary>标了“完成”或“不做了”的事还能找回吗？</summary><p>不能。了结的事会从列表中移除，也没有归档。还拿不准的话，先选“定个时间”，别急着扔掉。</p></details>
 <details><summary>换手机后内容会跟着走吗？</summary><p>不会。内容只保存在这台设备上，不会上传到 iCloud 或服务器。删除 App 时也会一起删除。</p></details>
 <details><summary>支持哪些设备？</summary><p>运行 iOS 17 或更高版本的 iPhone。</p></details></div>
       <p class="contact">有问题或发现错误，请发邮件到 <a href="mailto:leeo@kakao.com">leeo@kakao.com</a>。附上 iPhone 型号和 iOS 版本，我们能更快查明原因。</p>
@@ -137,7 +136,7 @@
   </main>
 
   <footer>
-    <nav id="languages" class="langs" aria-label="语言"><a href="../" hreflang="ko" lang="ko">한국어</a>
+    <nav id="languages" class="langs" aria-label="语言"><a href="../ko/" hreflang="ko" lang="ko">한국어</a>
 <a href="../en/" hreflang="en" lang="en">English</a>
 <a href="../zh-Hans/" hreflang="zh-Hans" lang="zh-Hans" aria-current="page">简体中文</a>
 <a href="../zh-Hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
@@ -171,6 +170,8 @@
     document.querySelectorAll(".langs a").forEach(a => a.addEventListener("click", () => {
       try { localStorage.setItem("sitegen-lang", a.hreflang) } catch (e) {}
     }));
+    const ct = new URLSearchParams(location.search).get("ct");   // 홍보 글에서 왔으면 그 글의 꼬리표를 App Store 까지
+    if (/^[a-z0-9-]{1,40}$/.test(ct)) document.querySelectorAll('a[href*="ct=web-landing"]').forEach(a => a.href = a.href.replace("ct=web-landing", "ct=" + ct));
   </script>
   <script src="../demo.js"></script>
 </body>

@@ -9,7 +9,7 @@
   <meta name="theme-color" content="#0a0d0f" media="(prefers-color-scheme: dark)">
   <meta name="apple-itunes-app" content="app-id=6813393019">
   <link rel="canonical" href="https://m1zz.github.io/Externalize/fi/">
-  <link rel="alternate" hreflang="ko" href="https://m1zz.github.io/Externalize/">
+  <link rel="alternate" hreflang="ko" href="https://m1zz.github.io/Externalize/ko/">
   <link rel="alternate" hreflang="en" href="https://m1zz.github.io/Externalize/en/">
   <link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/Externalize/zh-Hans/">
   <link rel="alternate" hreflang="zh-Hant" href="https://m1zz.github.io/Externalize/zh-Hant/">
@@ -32,7 +32,7 @@
   <link rel="alternate" hreflang="pl" href="https://m1zz.github.io/Externalize/pl/">
   <link rel="alternate" hreflang="sv" href="https://m1zz.github.io/Externalize/sv/">
   <link rel="alternate" hreflang="tr" href="https://m1zz.github.io/Externalize/tr/">
-  <link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/Externalize/">
+  <link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/Externalize/en/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Externalize: kirjaa nyt, päätä illalla">
   <meta property="og:description" content="Mieleen pulpahtava asia kirjataan parilla sanalla ja unohdetaan. Illalla jokainen saa päätöksen: tee heti, valitse aika tai hylkää. Kaikki maksutta.">
@@ -124,7 +124,6 @@
 <details><summary>Voiko iltamuistutuksen ajan vaihtaa tai sen laittaa pois?</summary><p>Napauta oikean yläkulman ratasta ▸ Iltamuistutus vaihtaaksesi ajan tai laittaaksesi sen pois. Oletus on klo 21.00, eikä muistutusta tule päivinä, jolloin mitään ei ole jäljellä.</p></details>
 <details><summary>En saa ilmoituksia.</summary><p>Jos Externalizen asetuksissa lukee, että ilmoitukset ovat pois päältä, napauta siellä olevaa painiketta ja laita ne päälle iPhonen asetuksista. Päivinä, jolloin mitään ei ole jäljellä, iltamuistutusta ei tule, ja se on normaalia.</p></details>
 <details><summary>Miten ajastettu asia palaa?</summary><p>Valitsemanasi aikana tulee ilmoitus. Pidä sitä painettuna ja valitse heti ”Valmis”, ”Huomenna aamulla” tai ”Hylkää”. Jos et tee mitään, asia palaa kohtaan ”Mielessä” ja päätät siitä seuraavalla kerralla.</p></details>
-<details><summary>Saako valmiiksi merkityn tai hylätyn asian takaisin?</summary><p>Ei. Päätetyt asiat poistuvat listalta, eikä arkistoa ole. Jos et ole varma, valitse mieluummin aika kuin hylkää.</p></details>
 <details><summary>Siirtyvätkö kirjaukset uuteen iPhoneen?</summary><p>Eivät. Kaikki pysyy tässä laitteessa eikä koskaan lähde iCloudiin tai palvelimelle. Kun poistat sovelluksen, kirjauksetkin poistuvat.</p></details>
 <details><summary>Millä laitteilla sovellus toimii?</summary><p>iPhonella, jossa on iOS 17 tai uudempi.</p></details></div>
       <p class="contact">Kysyttävää tai löysitkö virheen? Kirjoita osoitteeseen <a href="mailto:leeo@kakao.com">leeo@kakao.com</a>. Kerro mielellään iPhonen malli ja iOS-versio, niin pääsemme asiaan nopeammin.</p>
@@ -137,7 +136,7 @@
   </main>
 
   <footer>
-    <nav id="languages" class="langs" aria-label="Kieli"><a href="../" hreflang="ko" lang="ko">한국어</a>
+    <nav id="languages" class="langs" aria-label="Kieli"><a href="../ko/" hreflang="ko" lang="ko">한국어</a>
 <a href="../en/" hreflang="en" lang="en">English</a>
 <a href="../zh-Hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
 <a href="../zh-Hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
@@ -171,6 +170,8 @@
     document.querySelectorAll(".langs a").forEach(a => a.addEventListener("click", () => {
       try { localStorage.setItem("sitegen-lang", a.hreflang) } catch (e) {}
     }));
+    const ct = new URLSearchParams(location.search).get("ct");   // 홍보 글에서 왔으면 그 글의 꼬리표를 App Store 까지
+    if (/^[a-z0-9-]{1,40}$/.test(ct)) document.querySelectorAll('a[href*="ct=web-landing"]').forEach(a => a.href = a.href.replace("ct=web-landing", "ct=" + ct));
   </script>
   <script src="../demo.js"></script>
 </body>

@@ -139,10 +139,6 @@
         "a": "Seçtiğin saatte bildirim gelir. Basılı tutup hemen “Bitti”, “Yarın sabah” ya da “Vazgeç”i seçebilirsin. Hiçbir şey yapmazsan “Aklındakiler”e döner, bir sonraki seferde sonuçlandırırsın."
       },
       {
-        "q": "Bitti dediğim ya da vazgeçtiğim bir işi geri getirebilir miyim?",
-        "a": "Hayır. Sonuçlanan işler listeden çıkar ve arşiv yoktur. Emin değilsen vazgeçmek yerine bir saat seç."
-      },
-      {
         "q": "Yeni iPhone’a geçince notlarım taşınır mı?",
         "a": "Hayır. Her şey yalnızca bu aygıtta kalır, iCloud’a ya da bir sunucuya gönderilmez. Uygulamayı silersen notlar da silinir."
       },

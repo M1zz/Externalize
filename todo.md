@@ -29,3 +29,13 @@
 - [x] 중국 본토 App Store 계정이면 AI 생성 기능을 감춤(`ChinaMainlandGate`, Storefront CHN · 모르면 기기 지역 CN)
 - [ ] 다음 버전 제출
 - [ ] App Store Connect → 앱 → 일반 → App Compliance: AI-Generated or Synthetic Content "No", Security Assessment "No" (2027-01-31 까지)
+
+## 첫 출시 2026.53.1 (2027-01-02)
+- [x] LeeoKit 4.9.0, 설정에 의견 · 앞으로 만들 기능 · 데이터 안내, 축하와 답장 카드
+- [x] 핵심 기능 시험(ExternalizeTests)과 docs/core-features.json
+- [x] 지원 · 개인정보 페이지를 지금 앱에 맞게 (옛 "24시간 뒤 자동 삭제" 설명 제거, 24개 언어)
+- [ ] 알림이 실제로 오는지 기기에서 확인 (핵심 기능 notify, DeployBar 카드에서 체크)
+- [ ] App Store Connect: 연령 등급 · 콘텐츠 권한 · 개인정보 라벨 · 중국 본토 물음 둘
+- [ ] 첫 화면 제목의 앱 이름 빼기, 작은 글씨(.caption)를 본문 크기로 — 스토어 그림 24개 언어를 다시 찍어야 해서 다음 버전에
+- [ ] 2026-10-06 거절(4.3(a) 스팸, 계정 경고 포함) — 10-09 에 개념을 바꾼 뒤 아직 다시 내지 않았다. 달라진 점을 적은 답장과 함께 낼지 사용자가 정한다
+- [ ] 아이콘의 507 은 옛 개념(사물함 번호 메모)의 흔적 — 지금 앱과 맞는 아이콘 시안

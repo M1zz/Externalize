@@ -139,10 +139,6 @@
         "a": "Une notification arrive à l’heure choisie. Maintenez-la pour choisir directement « Fait », « Demain matin » ou « Abandonner ». Sans réponse, il retourne dans « En tête » et vous le réglez la fois suivante."
       },
       {
-        "q": "Puis-je récupérer un élément fait ou abandonné ?",
-        "a": "Non. Les éléments réglés quittent la liste et il n’y a pas d’archive. En cas de doute, choisissez une heure plutôt que d’abandonner."
-      },
-      {
         "q": "Mes notes me suivent-elles sur un nouvel iPhone ?",
         "a": "Non. Tout reste sur cet appareil et n’est jamais envoyé vers iCloud ni vers un serveur. Supprimer l’app supprime aussi les notes."
       },
