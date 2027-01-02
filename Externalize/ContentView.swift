@@ -36,7 +36,7 @@ struct ContentView: View {
                         memoList
                     }
                 }
-                .navigationTitle("Externalize")
+                .navigationBarTitleDisplayMode(.inline)
                 .toolbar {
                     ToolbarItemGroup(placement: .topBarTrailing) {
                         Button {
