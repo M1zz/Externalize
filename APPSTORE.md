@@ -22,6 +22,8 @@ DeployBar 가 이 파일을 읽어 App Store Connect 의 스토어 페이지를 
 “아 맞다, 그거 해야 하는데.” 떠오른 순간 적어 두고 잊으세요.
 저녁에 한 번, 남은 것마다 하기, 시간 정하기, 버리기 중 하나로 결말을 냅니다.
 
+할 일 목록도, 메모 앱도 아닙니다. 적는 한 줄, 저녁 알림 한 번, 그리고 세 가지 결말이 전부입니다.
+
 머릿속에 붙잡고 있는 일은 작아도 자리를 차지합니다. 뇌모리는 그 일을 머리 밖으로 꺼내 두는 곳입니다. 목록도 폴더도 마감일도 없습니다. 몇 글자 적으면 끝입니다.
 
 3초 적고, 잊어버리기
@@ -41,6 +43,12 @@ DeployBar 가 이 파일을 읽어 App Store Connect 의 스토어 페이지를 
 예약한 일이 돌아오면 알림에서 바로 했어요, 내일 아침, 버리기 중에 고를 수 있습니다.
 앱 아이콘 배지와 위젯에 남은 개수가 보입니다.
 목록이 비면 머리도 비어 있는 겁니다.
+
+왜 효과가 있나요
+실험에서, 끝내지 못한 목표는 구체적인 계획을 적고 나자 더는 생각을 방해하지 않았습니다. (Masicampo & Baumeister, 2011)
+잠들기 전 5분 동안 할 일을 적은 사람은 이미 끝낸 일을 적은 사람보다 더 빨리 잠들었습니다. (Scullin et al., 2018)
+여러 연구를 모아 살펴보니, 머리 밖에 알림을 남겨 두는 것은 하려던 일을 기억하는 데 매우 효과적이었습니다. (Gilbert et al., 2022)
+이 연구들은 방법을 시험한 것이며, 이 앱을 시험한 것은 아닙니다.
 
 모든 기능이 무료입니다. 계정도 로그인도 없고, 적은 내용은 이 기기에만 저장됩니다.
 
@@ -79,6 +87,8 @@ Jot it down, settle it tonight
 "Oh right, I need to..." Write it down the moment it pops up, then let it go.
 Once in the evening, every item gets an ending: do it, schedule it, or drop it.
 
+Not a to-do list, not a notes app. One line to write on, one reminder in the evening, and three endings.
+
 Small things you are trying to hold on to still take up room. Externalize is where they go instead. No lists, no folders, no due dates. A few words and you are done.
 
 THREE SECONDS, THEN LET GO
@@ -98,6 +108,12 @@ Things waiting over a day, and things you keep putting off, are marked.
 When a scheduled item comes back, the notification lets you mark it done, move it to tomorrow morning, or drop it.
 The app icon badge and the widget show how many are left.
 A clear list means a clear head.
+
+WHY THIS WORKS
+In experiments, unfinished goals stopped intruding on people's thoughts once they wrote a specific plan for them. (Masicampo & Baumeister, 2011)
+People who spent five minutes before bed writing a to-do list fell asleep faster than people who listed what they had already done. (Scullin et al., 2018)
+A review of the research found that leaving reminders outside your head is a highly effective way to remember what you meant to do. (Gilbert et al., 2022)
+These studies tested the methods, not this app.
 
 Every feature is free. No account, no sign-in, and what you write stays on this device.
 
@@ -136,6 +152,8 @@ Jot it down, sort it tonight
 “Oh, I must remember to…” Jot it down the moment it comes to you, then let it go.
 Once in the evening, every item gets an ending: do it, schedule it or drop it.
 
+Not a to-do list, not a notes app. One line to write on, one reminder in the evening, and three endings.
+
 Small things you keep trying to remember still take up room. Externalize is where they go instead. No lists, no folders, no due dates. A few words and you are done.
 
 THREE SECONDS, THEN LET GO
@@ -155,6 +173,12 @@ Anything waiting over a day, and anything you keep putting off, is flagged.
 When a scheduled item comes back, the notification lets you mark it as done, move it to tomorrow morning or drop it.
 The app icon badge and the widget show how many are left.
 A clear list means a clear head.
+
+WHY THIS WORKS
+In experiments, unfinished goals stopped intruding on people's thoughts once they wrote a specific plan for them. (Masicampo & Baumeister, 2011)
+People who spent five minutes before bed writing a to-do list fell asleep faster than people who listed what they had already done. (Scullin et al., 2018)
+A review of the research found that leaving reminders outside your head is a highly effective way to remember what you meant to do. (Gilbert et al., 2022)
+These studies tested the methods, not this app.
 
 Every feature is free. No account, no sign-in, and what you write stays on this device.
 
@@ -193,6 +217,8 @@ Externalize: 随手记待办
 “啊对了，我得……”——想到的那一刻就记下来，然后放心忘掉。
 晚上一次，给还没处理的每一项一个了结：现在做、定个时间，或者不做了。
 
+不是待办清单，也不是笔记应用。只有一行输入、晚上一次提醒和三种了结方式。
+
 脑子里一直惦记的事，哪怕再小也占地方。Externalize 就是让它们离开你脑子的地方。没有清单、文件夹，也没有截止日期。写几个字就行。
 
 3 秒记下，然后忘掉
@@ -212,6 +238,12 @@ Externalize: 随手记待办
 安排好的事回来时，可以直接在通知里选择完成、改到明早或不做了。
 App 图标角标和小组件会显示还剩几项。
 清单空了，脑子也就空了。
+
+为什么有效
+实验发现，为没完成的目标写下具体计划后，它们就不再干扰人们的思绪。 (Masicampo & Baumeister, 2011)
+睡前花五分钟写待办事项的人，比写下已完成事项的人更快入睡。 (Scullin et al., 2018)
+一篇研究综述发现，把提醒留在脑子之外，是记住要做的事非常有效的办法。 (Gilbert et al., 2022)
+这些研究验证的是方法，而不是本应用。
 
 所有功能全部免费。没有账号，无需登录，你写的内容只保存在这台设备上。
 
@@ -250,6 +282,8 @@ Externalize: 隨手記待辦
 「啊對了，我得……」——想到的那一刻就記下來，然後放心忘掉。
 晚上一次，給還沒處理的每一項一個了結：現在做、訂個時間，或者不做了。
 
+不是待辦清單，也不是筆記 App。只有一行輸入、晚上一次提醒和三種了結方式。
+
 腦中一直惦記的事，再小也會佔位子。Externalize 就是讓它們離開你腦袋的地方。沒有清單、資料夾，也沒有截止日期。寫幾個字就行。
 
 3 秒記下，然後忘掉
@@ -269,6 +303,12 @@ Externalize: 隨手記待辦
 排定的事回來時，可以直接在通知裡選擇完成、改到明早或不做了。
 App 圖像角標和小工具會顯示還剩幾項。
 清單空了，腦袋也就空了。
+
+為什麼有效
+實驗發現，為沒完成的目標寫下具體計畫後，它們就不再干擾人們的思緒。 (Masicampo & Baumeister, 2011)
+睡前花五分鐘寫待辦事項的人，比寫下已完成事項的人更快入睡。 (Scullin et al., 2018)
+一篇研究回顧發現，把提醒留在腦袋之外，是記住要做的事非常有效的辦法。 (Gilbert et al., 2022)
+這些研究驗證的是方法，而不是本 App。
 
 所有功能全部免費。沒有帳號，不用登入，你寫的內容只儲存在這部裝置上。
 
@@ -307,6 +347,8 @@ Externalize: 書いて忘れるメモ
 「あ、あれやらなきゃ」と思いついたその場で書き留めて、あとは忘れましょう。
 夜に一度、残っているものそれぞれに結論を出します。今やる、時間を決める、捨てる、のどれかです。
 
+やることリストでも、メモアプリでもありません。書くための1行と、夜に1回の通知と、3つの終わらせ方だけです。
+
 頭の中に抱えたままの用事は、小さくても場所を取ります。Externalizeは、それを頭の外に出しておく場所です。リストもフォルダも期限もありません。数文字書けば完了です。
 
 3秒で書いて、忘れる
@@ -326,6 +368,12 @@ Siriに「Externalizeに覚えて」と話しかけるか、アクションボ�
 予約したものが戻ってきたら、通知から「完了」「明日の朝」「捨てる」を選べます。
 アプリアイコンのバッジとウィジェットに、残りの件数が表示されます。
 リストが空なら、頭も空です。
+
+なぜ効果があるのか
+実験では、終わっていない目標も、具体的な計画を書き出すと頭に割り込んでこなくなりました。 (Masicampo & Baumeister, 2011)
+寝る前の5分間でやることを書いた人は、済んだことを書いた人より早く眠りにつきました。 (Scullin et al., 2018)
+研究をまとめたレビューによると、頭の外にリマインダーを残すことは、やるつもりのことを覚えておくのにとても効果的でした。 (Gilbert et al., 2022)
+これらの研究が確かめたのは方法であり、このアプリではありません。
 
 すべての機能が無料です。アカウントもログインも不要で、書いた内容はこのデバイスにだけ保存されます。
 
@@ -364,6 +412,8 @@ Externalize: список дел
 «Ах да, нужно же…» Запишите, как только мысль пришла, — и забудьте.
 Один раз вечером у каждой оставшейся записи будет финал: сделать, назначить время или отбросить.
 
+Не список дел и не приложение для заметок. Одна строка для записи, одно напоминание вечером и три варианта развязки.
+
 Мелочи, которые вы пытаетесь удержать в голове, всё равно занимают место. Externalize — это место, куда их можно переложить. Ни списков, ни папок, ни сроков. Пара слов — и готово.
 
 ТРИ СЕКУНДЫ — И ЗАБЫЛИ
@@ -383,6 +433,12 @@ Externalize: список дел
 Когда запланированная запись возвращается, в уведомлении можно отметить её сделанной, перенести на завтрашнее утро или отбросить.
 Значок приложения и виджет показывают, сколько записей осталось.
 Пустой список — свободная голова.
+
+Почему это работает
+В экспериментах незавершённые цели переставали отвлекать людей, как только те записывали для них конкретный план. (Masicampo & Baumeister, 2011)
+Те, кто перед сном пять минут записывал предстоящие дела, засыпали быстрее тех, кто записывал уже сделанное. (Scullin et al., 2018)
+Обзор исследований показал: напоминания вне головы — очень действенный способ не забыть о задуманном. (Gilbert et al., 2022)
+В этих исследованиях проверяли методы, а не это приложение.
 
 Все функции бесплатны. Без аккаунта и входа, а то, что вы пишете, хранится только на этом устройстве.
 
@@ -421,6 +477,8 @@ Anota hoy, decide por la noche
 “Ay, es verdad, tengo que…” Anótalo en cuanto se te ocurra y olvídalo.
 Una vez por la noche, cada pendiente tiene su final: hacerlo, programarlo o descartarlo.
 
+No es una lista de tareas ni una app de notas. Una línea para escribir, un recordatorio por la noche y tres finales.
+
 Las cosas pequeñas que intentas recordar también ocupan sitio. Externalize es donde van a parar. Sin listas, sin carpetas, sin fechas límite. Unas palabras y listo.
 
 TRES SEGUNDOS Y A OTRA COSA
@@ -440,6 +498,12 @@ Lo que lleva más de un día esperando, y lo que sigues posponiendo, aparece mar
 Cuando vuelve algo programado, la notificación te deja marcarlo como hecho, pasarlo a mañana por la mañana o descartarlo.
 La insignia del icono de la app y el widget muestran cuántos quedan.
 Lista vacía, mente despejada.
+
+Por qué funciona
+En varios experimentos, los objetivos pendientes dejaron de interrumpir los pensamientos en cuanto las personas escribieron un plan concreto. (Masicampo & Baumeister, 2011)
+Quienes dedicaron cinco minutos antes de dormir a escribir lo que tenían que hacer se durmieron antes que quienes anotaron lo que ya habían hecho. (Scullin et al., 2018)
+Una revisión de estudios concluyó que dejar recordatorios fuera de la cabeza es una forma muy eficaz de recordar lo que querías hacer. (Gilbert et al., 2022)
+Estos estudios pusieron a prueba los métodos, no esta app.
 
 Todas las funciones son gratis. Sin cuenta ni inicio de sesión, y lo que escribes se queda solo en este dispositivo.
 
@@ -478,6 +542,8 @@ Notieren, abends abhaken
 „Ach ja, das muss ich noch …“ Schreib es auf, sobald es dir einfällt, und lass es los.
 Einmal am Abend bekommt alles, was noch offen ist, ein Ende: erledigen, Zeit festlegen oder verwerfen.
 
+Keine To-do-Liste, keine Notiz-App. Eine Zeile zum Schreiben, eine Erinnerung am Abend und drei Arten, etwas abzuschließen.
+
 Kleinigkeiten, die du im Kopf behältst, nehmen trotzdem Platz weg. Externalize ist der Ort, an dem sie stattdessen landen. Keine Listen, keine Ordner, keine Fristen. Ein paar Worte, fertig.
 
 DREI SEKUNDEN, DANN LOSLASSEN
@@ -497,6 +563,12 @@ Was länger als einen Tag wartet und was du immer wieder verschiebst, wird marki
 Kommt ein geplanter Eintrag zurück, kannst du ihn direkt in der Mitteilung als erledigt markieren, auf morgen früh verschieben oder verwerfen.
 Das Badge auf dem App-Symbol und das Widget zeigen, wie viele noch offen sind.
 Leere Liste, freier Kopf.
+
+Warum das funktioniert
+In Experimenten drängten sich unerledigte Ziele nicht mehr in die Gedanken, sobald die Teilnehmenden einen konkreten Plan dafür aufgeschrieben hatten. (Masicampo & Baumeister, 2011)
+Wer vor dem Schlafengehen fünf Minuten lang Aufgaben aufschrieb, schlief schneller ein als Personen, die bereits Erledigtes notierten. (Scullin et al., 2018)
+Eine Übersichtsarbeit kam zu dem Ergebnis: Erinnerungen außerhalb des Kopfes abzulegen ist sehr wirksam, um an Vorhaben zu denken. (Gilbert et al., 2022)
+Diese Studien haben die Methoden untersucht, nicht diese App.
 
 Alle Funktionen sind kostenlos. Kein Account, keine Anmeldung, und was du schreibst, bleibt auf diesem Gerät.
 
@@ -535,6 +607,8 @@ Notez, oubliez, réglez le soir
 « Ah oui, il faut que je… » Notez-le dès que ça vous vient, puis oubliez-le.
 Une fois le soir venu, chaque chose restante reçoit une fin : la faire, la planifier ou l’abandonner.
 
+Ni liste de tâches, ni app de notes. Une ligne pour écrire, un rappel le soir et trois façons d’en finir.
+
 Les petites choses qu’on garde en tête prennent quand même de la place. Externalize est l’endroit où les déposer. Ni listes, ni dossiers, ni échéances. Quelques mots et c’est fait.
 
 TROIS SECONDES, PUIS LÂCHEZ PRISE
@@ -554,6 +628,12 @@ Ce qui attend depuis plus d’un jour et ce que vous repoussez sans cesse sont s
 Quand un élément planifié revient, la notification vous permet de le marquer comme fait, de le reporter à demain matin ou de l’abandonner.
 Le badge de l’icône et le widget indiquent combien il en reste.
 Liste vide, esprit libre.
+
+Pourquoi ça marche
+Lors d’expériences, les objectifs inachevés ont cessé de s’imposer à l’esprit dès que les participants ont écrit un plan précis. (Masicampo & Baumeister, 2011)
+Les personnes qui ont passé cinq minutes à écrire leurs tâches à venir avant de dormir se sont endormies plus vite que celles qui notaient ce qu’elles avaient déjà fait. (Scullin et al., 2018)
+Une synthèse des recherches montre que laisser des rappels hors de sa tête est un moyen très efficace de se souvenir de ce qu’on voulait faire. (Gilbert et al., 2022)
+Ces études ont testé les méthodes, pas cette app.
 
 Toutes les fonctions sont gratuites. Pas de compte, pas de connexion, et ce que vous écrivez reste sur cet appareil.
 
@@ -592,6 +672,8 @@ Annota, poi chiudi stasera
 «Ah già, devo…» Scrivilo appena ti viene in mente, poi lascialo andare.
 Una volta la sera, ogni cosa ancora aperta riceve una conclusione: farla, programmarla o lasciarla perdere.
 
+Non è una lista di cose da fare né un’app di note. Una riga per scrivere, un promemoria la sera e tre modi per chiudere.
+
 Le piccole cose che tieni a mente occupano comunque spazio. Externalize è il posto dove metterle. Niente liste, cartelle o scadenze. Due parole e hai finito.
 
 TRE SECONDI, POI LASCIA ANDARE
@@ -611,6 +693,12 @@ Quello che aspetta da più di un giorno e quello che continui a rimandare è seg
 Quando una voce programmata torna, dalla notifica puoi segnarla come fatta, spostarla a domani mattina o lasciarla perdere.
 Il badge sull’icona dell’app e il widget mostrano quante ne restano.
 Lista vuota, testa libera.
+
+Perché funziona
+Negli esperimenti, gli obiettivi in sospeso hanno smesso di intromettersi nei pensieri quando le persone hanno scritto un piano preciso. (Masicampo & Baumeister, 2011)
+Chi prima di dormire ha passato cinque minuti a scrivere le cose da fare si è addormentato più in fretta di chi ha elencato quelle già fatte. (Scullin et al., 2018)
+Una rassegna degli studi ha concluso che lasciare promemoria fuori dalla testa è un modo molto efficace per ricordare ciò che si voleva fare. (Gilbert et al., 2022)
+Questi studi hanno messo alla prova i metodi, non questa app.
 
 Tutte le funzioni sono gratuite. Nessun account, nessun accesso, e quello che scrivi resta su questo dispositivo.
 
@@ -649,6 +737,8 @@ Anote agora, resolva à noite
 “Ah, é verdade, preciso…” Anote assim que vier à cabeça e esqueça.
 Uma vez à noite, cada item ganha um fim: fazer, agendar ou descartar.
 
+Não é uma lista de tarefas nem um app de notas. Uma linha para escrever, um lembrete à noite e três desfechos.
+
 As coisas pequenas que você tenta guardar na memória também ocupam espaço. O Externalize é para onde elas vão. Sem listas, sem pastas, sem prazos. Poucas palavras e pronto.
 
 TRÊS SEGUNDOS E ESQUEÇA
@@ -668,6 +758,12 @@ O que espera há mais de um dia, e o que você vive adiando, fica marcado.
 Quando um item agendado volta, a notificação deixa você marcá-lo como feito, passá-lo para amanhã de manhã ou descartá-lo.
 O selo no ícone do app e o widget mostram quantos restam.
 Lista vazia, cabeça leve.
+
+Por que funciona
+Em experimentos, objetivos pendentes pararam de invadir os pensamentos quando as pessoas escreveram um plano específico para eles. (Masicampo & Baumeister, 2011)
+Quem passou cinco minutos antes de dormir escrevendo o que tinha a fazer pegou no sono mais rápido do que quem listou o que já tinha feito. (Scullin et al., 2018)
+Uma revisão de estudos concluiu que deixar lembretes fora da cabeça é um jeito muito eficaz de lembrar o que você pretendia fazer. (Gilbert et al., 2022)
+Esses estudos testaram os métodos, não este app.
 
 Todos os recursos são gratuitos. Sem conta e sem login, e o que você escreve fica só neste aparelho.
 
@@ -706,6 +802,8 @@ Externalize: จดแล้วลืม
 “อ้าว ลืมไปเลย ต้อง…” จดไว้ทันทีที่นึกได้ แล้วปล่อยวาง
 วันละครั้งตอนเย็น ทุกเรื่องที่เหลือจะได้ข้อสรุป: ทำเลย กำหนดเวลา หรือทิ้งไป
 
+ไม่ใช่รายการสิ่งที่ต้องทำ และไม่ใช่แอปจดโน้ต มีแค่หนึ่งบรรทัดให้เขียน การเตือนหนึ่งครั้งตอนค่ำ และทางจบสามแบบ
+
 เรื่องเล็ก ๆ ที่พยายามจำไว้ก็ยังกินพื้นที่ในหัว Externalize คือที่ให้เรื่องเหล่านั้นไปอยู่แทน ไม่มีลิสต์ ไม่มีโฟลเดอร์ ไม่มีกำหนดส่ง พิมพ์ไม่กี่คำก็เสร็จ
 
 จด 3 วินาที แล้วปล่อยวาง
@@ -725,6 +823,12 @@ Externalize: จดแล้วลืม
 เมื่อเรื่องที่ตั้งเวลาไว้กลับมา เลือกจากการแจ้งเตือนได้เลยว่าเสร็จแล้ว เลื่อนเป็นพรุ่งนี้เช้า หรือทิ้งไป
 ตัวเลขบนไอคอนแอปและวิดเจ็ตบอกว่ายังเหลืออีกกี่เรื่อง
 ลิสต์โล่ง หัวก็โล่ง
+
+ทำไมวิธีนี้จึงได้ผล
+ในการทดลอง เป้าหมายที่ยังทำไม่เสร็จเลิกรบกวนความคิด เมื่อผู้เข้าร่วมเขียนแผนที่ชัดเจนไว้ (Masicampo & Baumeister, 2011)
+คนที่ใช้เวลาห้านาทีก่อนนอนเขียนสิ่งที่ต้องทำ หลับเร็วกว่าคนที่เขียนสิ่งที่ทำเสร็จแล้ว (Scullin et al., 2018)
+บทความทบทวนงานวิจัยพบว่า การฝากสิ่งเตือนความจำไว้นอกหัวเป็นวิธีที่ได้ผลดีมากในการจำสิ่งที่ตั้งใจจะทำ (Gilbert et al., 2022)
+งานวิจัยเหล่านี้ทดสอบวิธีการ ไม่ได้ทดสอบแอปนี้
 
 ใช้ได้ทุกฟีเจอร์ฟรี ไม่ต้องมีบัญชี ไม่ต้องลงชื่อเข้าใช้ และสิ่งที่จดจะเก็บไว้ในเครื่องนี้เท่านั้น
 
@@ -763,6 +867,8 @@ Tối đến giải quyết từng việc
 “À đúng rồi, mình phải…” Ghi lại ngay lúc chợt nhớ ra, rồi buông.
 Mỗi tối một lần, mỗi việc còn lại có một cái kết: làm ngay, hẹn giờ hoặc bỏ đi.
 
+Không phải danh sách việc cần làm, cũng không phải ứng dụng ghi chú. Một dòng để viết, một lời nhắc buổi tối và ba cách kết thúc.
+
 Những việc nhỏ mà bạn cố nhớ vẫn chiếm chỗ trong đầu. Externalize là nơi để chúng ở thay bạn. Không danh sách, không thư mục, không hạn chót. Chỉ cần gõ vài chữ là xong.
 
 GHI TRONG 3 GIÂY, RỒI BUÔNG
@@ -782,6 +888,12 @@ Việc tồn hơn một ngày và việc bị hoãn nhiều lần sẽ được 
 Khi việc đã hẹn quay lại, bạn có thể chọn ngay trong thông báo: xong, chuyển sang sáng mai hoặc bỏ đi.
 Huy hiệu trên biểu tượng ứng dụng và tiện ích cho biết còn bao nhiêu việc.
 Danh sách trống nghĩa là đầu óc nhẹ.
+
+Vì sao cách này hiệu quả
+Trong các thí nghiệm, những mục tiêu dang dở không còn xen vào suy nghĩ khi người tham gia viết ra một kế hoạch cụ thể. (Masicampo & Baumeister, 2011)
+Người dành năm phút trước khi ngủ để viết việc cần làm đã ngủ nhanh hơn người liệt kê những việc đã xong. (Scullin et al., 2018)
+Một bài tổng quan nghiên cứu cho thấy để lời nhắc ở bên ngoài đầu óc là cách rất hiệu quả để nhớ việc mình định làm. (Gilbert et al., 2022)
+Các nghiên cứu này kiểm chứng phương pháp, không phải ứng dụng này.
 
 Mọi tính năng đều miễn phí. Không cần tài khoản, không cần đăng nhập, và những gì bạn ghi chỉ lưu trên thiết bị này.
 
@@ -820,6 +932,8 @@ Zapište a zapomeňte do večera
 „Jé, vždyť musím…“ Zapište to v okamžiku, kdy vás to napadne, a pusťte to z hlavy.
 Jednou večer dostane každá zbylá věc svůj konec: udělat ji, naplánovat ji, nebo zahodit.
 
+Není to seznam úkolů ani aplikace na poznámky. Jeden řádek na psaní, jedno připomenutí večer a tři způsoby, jak věc uzavřít.
+
 Maličkosti, které se snažíte držet v hlavě, stejně zabírají místo. Externalize je místo, kam je můžete odložit. Žádné seznamy, složky ani termíny. Pár slov a je hotovo.
 
 TŘI VTEŘINY A PUSTIT Z HLAVY
@@ -839,6 +953,12 @@ Věci, které čekají déle než den, a ty, které pořád odkládáte, jsou oz
 Když se naplánovaná věc vrátí, v oznámení ji můžete označit jako hotovou, přesunout na zítřek ráno, nebo zahodit.
 Označení na ikoně aplikace a widget ukazují, kolik věcí zbývá.
 Prázdný seznam, čistá hlava.
+
+Proč to funguje
+V experimentech se nesplněné cíle přestaly vtírat do myšlenek, jakmile si k nim lidé napsali konkrétní plán. (Masicampo & Baumeister, 2011)
+Lidé, kteří si před spaním pět minut psali, co je čeká, usnuli rychleji než ti, kteří sepisovali, co už mají hotové. (Scullin et al., 2018)
+Přehled výzkumů ukázal, že nechat si připomínky mimo hlavu je velmi účinný způsob, jak nezapomenout na to, co jste chtěli udělat. (Gilbert et al., 2022)
+Tyto studie zkoumaly metody, ne tuto aplikaci.
 
 Všechny funkce jsou zdarma. Bez účtu a přihlášení a to, co napíšete, zůstává jen v tomto zařízení.
 
@@ -877,6 +997,8 @@ Skriv ned, afgør i aften
 “Nåh ja, det skal jeg jo …” Skriv det ned i det øjeblik, det dukker op, og slip det.
 Én gang om aftenen får alt, der er tilbage, en afslutning: gør det, vælg et tidspunkt eller drop det.
 
+Ikke en to-do-liste og ikke en noteapp. Én linje at skrive på, én påmindelse om aftenen og tre måder at afslutte på.
+
 Små ting, du prøver at huske, fylder alligevel i hovedet. Externalize er stedet, hvor de kan ligge i stedet. Ingen lister, ingen mapper, ingen deadlines. Et par ord, så er du færdig.
 
 TRE SEKUNDER, SÅ GLEMMER DU DET
@@ -896,6 +1018,12 @@ Ting, der har ventet over en dag, og ting, du bliver ved med at udskyde, bliver 
 Når en planlagt ting kommer tilbage, kan du i notifikationen markere den som færdig, flytte den til i morgen tidlig eller droppe den.
 Mærket på appikonet og widgetten viser, hvor mange der er tilbage.
 Tom liste, frit hoved.
+
+Derfor virker det
+I forsøg holdt uafsluttede mål op med at trænge sig på i tankerne, når folk skrev en konkret plan for dem. (Masicampo & Baumeister, 2011)
+Folk, der brugte fem minutter før sengetid på at skrive, hvad de skulle nå, faldt hurtigere i søvn end folk, der skrev, hvad de allerede havde gjort. (Scullin et al., 2018)
+En gennemgang af forskningen viste, at påmindelser uden for hovedet er en meget effektiv måde at huske det, man ville gøre. (Gilbert et al., 2022)
+Studierne har testet metoderne, ikke denne app.
 
 Alle funktioner er gratis. Ingen konto, intet login, og det, du skriver, bliver på denne enhed.
 
@@ -934,6 +1062,8 @@ Externalize: Άδειασε το μυαλό
 «Α, ναι, πρέπει να…» Σημείωσέ το τη στιγμή που σου έρχεται και ξέχνα το.
 Μία φορά το βράδυ, κάθε σημείωση παίρνει ένα τέλος: την κάνεις, ορίζεις ώρα ή την πετάς.
 
+Δεν είναι λίστα εργασιών ούτε εφαρμογή σημειώσεων. Μία γραμμή για να γράφετε, μία υπενθύμιση το βράδυ και τρεις τρόποι να κλείσει κάτι.
+
 Ακόμα και τα μικρά πράγματα που προσπαθείς να θυμάσαι πιάνουν χώρο στο μυαλό. Το Externalize είναι το μέρος όπου πηγαίνουν. Χωρίς λίστες, χωρίς φακέλους, χωρίς προθεσμίες. Λίγες λέξεις και τελείωσες.
 
 ΤΡΙΑ ΔΕΥΤΕΡΟΛΕΠΤΑ ΚΑΙ ΞΕΧΝΑΣ
@@ -953,6 +1083,12 @@ Externalize: Άδειασε το μυαλό
 Όταν ένα προγραμματισμένο στοιχείο επιστρέφει, από την ειδοποίηση μπορείς να το σημειώσεις ως έγινε, να το μεταφέρεις στο αυριανό πρωί ή να το πετάξεις.
 Το εικονίδιο της εφαρμογής και το widget δείχνουν πόσα έχουν μείνει.
 Καθαρή λίστα, καθαρό μυαλό.
+
+Γιατί λειτουργεί
+Σε πειράματα, οι ανεκπλήρωτοι στόχοι έπαψαν να εισβάλλουν στις σκέψεις όταν οι συμμετέχοντες έγραψαν ένα συγκεκριμένο σχέδιο. (Masicampo & Baumeister, 2011)
+Όσοι αφιέρωσαν πέντε λεπτά πριν από τον ύπνο για να γράψουν τι έχουν να κάνουν κοιμήθηκαν πιο γρήγορα από όσους έγραψαν τι είχαν ήδη κάνει. (Scullin et al., 2018)
+Μια ανασκόπηση ερευνών έδειξε ότι οι υπενθυμίσεις έξω από το μυαλό είναι πολύ αποτελεσματικός τρόπος να θυμάστε όσα θέλατε να κάνετε. (Gilbert et al., 2022)
+Οι μελέτες αυτές εξέτασαν τις μεθόδους, όχι αυτή την εφαρμογή.
 
 Όλες οι λειτουργίες είναι δωρεάν. Χωρίς λογαριασμό, χωρίς σύνδεση, και ό,τι γράφεις μένει μόνο σε αυτή τη συσκευή.
 
@@ -991,6 +1127,8 @@ Kirjaa ylös, päätä illalla
 ”Ai niin, pitäisi vielä…” Kirjaa ylös heti, kun asia tulee mieleen, ja unohda se.
 Illalla jokainen jäljelle jäänyt asia saa lopun: tee se, ajasta se tai hylkää se.
 
+Ei tehtävälista eikä muistiinpanosovellus. Yksi rivi kirjoittamiseen, yksi muistutus illalla ja kolme tapaa päättää asia.
+
 Pienetkin asiat, joita yrität muistaa, vievät tilaa päästä. Externalize on paikka, johon ne voi jättää. Ei listoja, ei kansioita, ei määräaikoja. Muutama sana, ja olet valmis.
 
 KOLME SEKUNTIA, SITTEN IRTI
@@ -1010,6 +1148,12 @@ Yli vuorokauden odottaneet ja yhä uudelleen lykätyt asiat merkitään.
 Kun ajastettu asia palaa, ilmoituksesta voit merkitä sen tehdyksi, siirtää sen huomisaamuun tai hylätä sen.
 Sovelluskuvakkeen merkki ja widget näyttävät, montako on jäljellä.
 Tyhjä lista, kevyt mieli.
+
+Miksi tämä toimii
+Kokeissa keskeneräiset tavoitteet lakkasivat tunkeutumasta ajatuksiin, kun ihmiset kirjoittivat niille tarkan suunnitelman. (Masicampo & Baumeister, 2011)
+Ne, jotka kirjoittivat ennen nukkumaanmenoa viisi minuuttia tulevia tehtäviään, nukahtivat nopeammin kuin ne, jotka luettelivat jo tehtyjä asioita. (Scullin et al., 2018)
+Tutkimuskatsauksen mukaan muistutusten jättäminen pään ulkopuolelle on erittäin tehokas tapa muistaa, mitä aikoi tehdä. (Gilbert et al., 2022)
+Tutkimuksissa testattiin menetelmiä, ei tätä sovellusta.
 
 Kaikki ominaisuudet ovat ilmaisia. Ei tiliä, ei kirjautumista, ja kirjoittamasi pysyy tällä laitteella.
 
@@ -1048,6 +1192,8 @@ Beres satu per satu tiap malam
 “Oh iya, aku harus…” Catat begitu terlintas, lalu lepaskan.
 Sekali tiap malam, setiap hal yang tersisa diberi akhir: kerjakan, jadwalkan, atau buang.
 
+Bukan daftar tugas, bukan aplikasi catatan. Satu baris untuk menulis, satu pengingat di malam hari, dan tiga cara mengakhirinya.
+
 Hal-hal kecil yang coba kamu ingat tetap memakan ruang di kepala. Externalize adalah tempat untuk menaruhnya. Tanpa daftar, tanpa folder, tanpa tenggat. Ketik beberapa kata, selesai.
 
 TIGA DETIK, LALU LEPASKAN
@@ -1067,6 +1213,12 @@ Yang menunggu lebih dari sehari, dan yang terus kamu tunda, diberi tanda.
 Saat hal terjadwal kembali, kamu bisa langsung memilih di notifikasi: selesai, pindah ke besok pagi, atau buang.
 Badge ikon aplikasi dan widget menunjukkan berapa yang tersisa.
 Daftar kosong berarti kepala lega.
+
+Mengapa cara ini berhasil
+Dalam eksperimen, tujuan yang belum selesai berhenti mengganggu pikiran setelah orang menuliskan rencana yang jelas. (Masicampo & Baumeister, 2011)
+Orang yang meluangkan lima menit sebelum tidur untuk menulis hal yang harus dilakukan tertidur lebih cepat daripada yang menulis hal yang sudah selesai. (Scullin et al., 2018)
+Sebuah tinjauan penelitian menemukan bahwa menaruh pengingat di luar kepala sangat efektif untuk mengingat hal yang ingin dilakukan. (Gilbert et al., 2022)
+Penelitian ini menguji metodenya, bukan aplikasi ini.
 
 Semua fitur gratis. Tanpa akun, tanpa masuk, dan apa yang kamu tulis hanya tersimpan di perangkat ini.
 
@@ -1105,6 +1257,8 @@ Skriv det ned, avgjør i kveld
 «Å ja, jeg må jo …» Skriv det ned i det øyeblikket det dukker opp, og slipp det.
 Én gang om kvelden får alt som er igjen en avslutning: gjør det, sett en tid eller dropp det.
 
+Ikke en gjøremålsliste og ikke en notatapp. Én linje å skrive på, én påminnelse om kvelden og tre måter å avslutte på.
+
 Små ting du prøver å huske, tar likevel plass. Externalize er stedet de kan ligge i stedet. Ingen lister, ingen mapper, ingen frister. Noen få ord, så er du ferdig.
 
 TRE SEKUNDER, SÅ GLEMMER DU DET
@@ -1124,6 +1278,12 @@ Ting som har ventet over en dag, og ting du stadig utsetter, blir merket.
 Når en planlagt ting kommer tilbake, kan du i varselet markere den som ferdig, flytte den til i morgen tidlig eller droppe den.
 Merket på appikonet og widgeten viser hvor mange som er igjen.
 Tom liste, ryddig hode.
+
+Derfor virker det
+I eksperimenter sluttet uferdige mål å trenge seg på i tankene når folk skrev ned en konkret plan for dem. (Masicampo & Baumeister, 2011)
+De som brukte fem minutter før leggetid på å skrive hva de skulle gjøre, sovnet raskere enn de som skrev ned hva de allerede hadde gjort. (Scullin et al., 2018)
+En gjennomgang av forskningen fant at påminnelser utenfor hodet er en svært effektiv måte å huske det du hadde tenkt å gjøre. (Gilbert et al., 2022)
+Studiene testet metodene, ikke denne appen.
 
 Alle funksjoner er gratis. Ingen konto, ingen innlogging, og det du skriver, blir på denne enheten.
 
@@ -1162,6 +1322,8 @@ Noteer nu, beslis vanavond
 “O ja, ik moet nog…” Noteer het zodra het opkomt en laat het los.
 Eén keer per avond krijgt alles wat nog openstaat een einde: doe het, plan het of gooi het weg.
 
+Geen takenlijst, geen notitie-app. Eén regel om op te schrijven, één herinnering in de avond en drie manieren om iets af te ronden.
+
 Kleine dingen die je probeert te onthouden nemen toch ruimte in je hoofd in. In Externalize kunnen ze naartoe. Geen lijsten, geen mappen, geen deadlines. Een paar woorden en je bent klaar.
 
 DRIE SECONDEN, DAN LOSLATEN
@@ -1181,6 +1343,12 @@ Dingen die al langer dan een dag wachten, en dingen die je steeds uitstelt, zijn
 Komt een gepland ding terug, dan kun je het in de melding afvinken, naar morgenochtend verplaatsen of weggooien.
 De badge op het appicoon en de widget laten zien hoeveel er nog over zijn.
 Een lege lijst is een opgeruimd hoofd.
+
+Waarom dit werkt
+In experimenten drongen onafgemaakte doelen zich niet meer op zodra mensen er een concreet plan voor opschreven. (Masicampo & Baumeister, 2011)
+Mensen die voor het slapen vijf minuten opschreven wat ze nog moesten doen, vielen sneller in slaap dan mensen die noteerden wat al klaar was. (Scullin et al., 2018)
+Een overzicht van het onderzoek liet zien dat herinneringen buiten je hoofd bewaren een zeer effectieve manier is om te onthouden wat je wilde doen. (Gilbert et al., 2022)
+Deze onderzoeken testten de methoden, niet deze app.
 
 Alle functies zijn gratis. Geen account, geen inlog, en wat je schrijft blijft op dit apparaat.
 
@@ -1219,6 +1387,8 @@ Zapisz i zapomnij do wieczora
 „Ach, muszę przecież…” Zapisz to w chwili, gdy przyjdzie do głowy, i zapomnij.
 Raz wieczorem każda pozostała sprawa dostaje zakończenie: zrób ją, wyznacz czas albo odpuść.
 
+To nie lista zadań ani aplikacja do notatek. Jedna linijka do pisania, jedno przypomnienie wieczorem i trzy sposoby zakończenia sprawy.
+
 Drobiazgi, które próbujesz trzymać w głowie, i tak zajmują miejsce. Externalize to miejsce, gdzie możesz je odłożyć. Bez list, folderów i terminów. Kilka słów i gotowe.
 
 TRZY SEKUNDY I PUSZCZASZ
@@ -1238,6 +1408,12 @@ Sprawy czekające ponad dobę oraz te, które ciągle odkładasz, są oznaczone.
 Gdy zaplanowana sprawa wraca, w powiadomieniu możesz oznaczyć ją jako zrobioną, przełożyć na jutro rano albo odpuścić.
 Znaczek na ikonie aplikacji i widżet pokazują, ile spraw zostało.
 Pusta lista to czysta głowa.
+
+Dlaczego to działa
+W eksperymentach niedokończone cele przestawały wdzierać się w myśli, gdy uczestnicy zapisali dla nich konkretny plan. (Masicampo & Baumeister, 2011)
+Osoby, które przed snem przez pięć minut zapisywały, co mają do zrobienia, zasypiały szybciej niż te, które spisywały rzeczy już zrobione. (Scullin et al., 2018)
+Przegląd badań wykazał, że zostawianie przypomnień poza głową to bardzo skuteczny sposób, by pamiętać o tym, co chciało się zrobić. (Gilbert et al., 2022)
+Te badania sprawdzały metody, a nie tę aplikację.
 
 Wszystkie funkcje są darmowe. Bez konta i logowania, a to, co zapiszesz, zostaje tylko na tym urządzeniu.
 
@@ -1276,6 +1452,8 @@ Skriv ner, avgör ikväll
 ”Just det, jag måste ju…” Skriv ner det i samma stund som det dyker upp och släpp det.
 En gång på kvällen får allt som är kvar ett slut: gör det, välj en tid eller släng det.
 
+Inte en att göra-lista och inte en anteckningsapp. En rad att skriva på, en påminnelse på kvällen och tre sätt att avsluta.
+
 Små saker du försöker komma ihåg tar plats i huvudet. Externalize är stället där de får ligga i stället. Inga listor, inga mappar, inga deadlines. Några ord, sedan är du klar.
 
 TRE SEKUNDER, SEN SLÄPP DET
@@ -1295,6 +1473,12 @@ Sådant som väntat i över ett dygn och sådant du skjuter upp gång på gång 
 När en tidsatt sak kommer tillbaka kan du i aviseringen markera den som klar, flytta den till i morgon bitti eller slänga den.
 Märket på appikonen och widgeten visar hur många som är kvar.
 En tom lista betyder ett rensat huvud.
+
+Därför fungerar det
+I experiment slutade ouppfyllda mål att tränga sig på i tankarna när deltagarna skrev ner en konkret plan för dem. (Masicampo & Baumeister, 2011)
+De som ägnade fem minuter före sänggåendet åt att skriva vad de skulle göra somnade snabbare än de som skrev vad de redan hade gjort. (Scullin et al., 2018)
+En forskningsöversikt visade att påminnelser utanför huvudet är ett mycket effektivt sätt att komma ihåg det man tänkt göra. (Gilbert et al., 2022)
+Studierna testade metoderna, inte den här appen.
 
 Alla funktioner är gratis. Inget konto, ingen inloggning, och det du skriver stannar på den här enheten.
 
@@ -1333,6 +1517,8 @@ Not al, akşam sonuçlandır
 “Aa doğru, şunu yapmam lazım…” Aklına geldiği anda yaz, sonra unut.
 Akşam bir kez, kalan her işe bir son verirsin: yap, zamanla ya da vazgeç.
 
+Yapılacaklar listesi değil, not uygulaması da değil. Yazmak için bir satır, akşam bir hatırlatma ve üç farklı son.
+
 Aklında tutmaya çalıştığın küçük işler de yer kaplar. Externalize onların gideceği yerdir. Liste yok, klasör yok, son tarih yok. Birkaç kelime yeter.
 
 Üç saniye yaz, sonra bırak
@@ -1352,6 +1538,12 @@ Bir günden uzun bekleyenler ve sürekli ertelediklerin işaretlenir.
 Zamanladığın bir iş geri geldiğinde bildirimden bitti diyebilir, yarın sabaha alabilir ya da vazgeçebilirsin.
 Uygulama simgesindeki rozet ve widget kaç iş kaldığını gösterir.
 Liste boşsa kafa da rahat.
+
+Neden işe yarıyor
+Deneylerde, insanlar somut bir plan yazdıktan sonra yarım kalan hedefler akıllarını kurcalamayı bıraktı. (Masicampo & Baumeister, 2011)
+Yatmadan önce beş dakika yapacaklarını yazanlar, yaptıklarını yazanlardan daha çabuk uykuya daldı. (Scullin et al., 2018)
+Araştırmaları derleyen bir çalışma, hatırlatıcıları zihnin dışında tutmanın yapmak istediklerinizi hatırlamada çok etkili olduğunu buldu. (Gilbert et al., 2022)
+Bu çalışmalar yöntemleri sınadı, bu uygulamayı değil.
 
 Tüm özellikler ücretsiz. Hesap yok, giriş yok; yazdıkların yalnızca bu cihazda kalır.
 
@@ -1377,10 +1569,8 @@ https://m1zz.github.io/Externalize/tr/privacy.html
 
 ## 연령 등급
 
-<!-- 내용 문항이 전부 '해당 없음' 인 앱이면 아래 주석을 풀어라.
-     애플에 하는 내용 신고이므로 사람이 판단해서 적는다.
+<!-- 사용자 확인 (2027-01-02, 허브): 내용 문항 전부 해당 없음. -->
 해당 없음
--->
 
 ## 손쉬운 사용
 
@@ -1394,3 +1584,36 @@ darkInterface
 differentiateWithoutColor
 sufficientContrast
 reducedMotion
+
+## 심사 메모
+
+This build replaces the concept that was rejected on October 6, 2026 under Guideline 4.3(a). Version 1.0 (7) was "Externalize: Expiring Notes", a notes app whose entries deleted themselves. That concept is gone.
+
+What the app is now
+
+Externalize is a once-a-day closing routine for loose thoughts. You write a thought on one line. In the evening, only if something is still open, you get one reminder. The app then shows what is left one item at a time, and each item has to get an ending: do it now (with a two-minute timer), pick a time, or drop it. The goal is an empty list every evening.
+
+What makes it different
+
+- It is not a to-do list: no lists, folders, priorities, tags, due-date fields or calendar.
+- It is not a notes app: nothing is meant to be kept. Items waiting over a day, or put off three times, are marked so the user decides.
+- Dropping something counts as a good ending, next to doing it. Looking Back (chart icon) shows what was done and dropped this week, and lets the user bring an item back.
+- Before submitting we searched the descriptions of 276 apps returned by 16 App Store searches in the US and Korea for terms such as "brain dump", "evening review" and "shutdown ritual", and read the closest ones. They plan a day on a calendar, sort thoughts into categories, or limit a day to three tasks. We did not find another app that combines one line, a single conditional evening reminder, and a one-at-a-time session that ends every item.
+
+Why it is built this way (Settings > Why this works)
+
+- Masicampo & Baumeister (2011), Journal of Personality and Social Psychology: unfinished goals stopped intruding once people wrote a specific plan. This is why "Pick a time" is an ending.
+- Scullin et al. (2018), Journal of Experimental Psychology: General: writing a to-do list for five minutes before bed helped people fall asleep faster than listing completed activities. This is why the session is in the evening.
+- Gilbert et al. (2022), Psychonomic Bulletin & Review: leaving reminders outside the head is highly effective for remembering intentions.
+These studies tested the methods, not this app, and the app says so on that screen. It makes no medical claims.
+
+Code
+
+The app was designed and written by us for this purpose and uses no template. Our apps share one in-house Swift package, LeeoKit, for the feedback form, diagnostics and the support rows in Settings.
+
+How to try it
+
+1. Type two or three thoughts into the line at the bottom of the screen.
+2. Start settling from the main screen. Items appear one at a time. Choose Do it now, Pick a time, or Drop it.
+3. Open the chart icon to see the week, and Settings > Why this works.
+No account is needed. Every feature is free. Optional tips unlock nothing.

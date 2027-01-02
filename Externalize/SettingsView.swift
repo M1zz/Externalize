@@ -36,6 +36,12 @@ struct SettingsView: View {
                     }
                 }
 
+                Section {
+                    NavigationLink { WhyView() } label: {
+                        Label("Why this works", systemImage: "book")
+                    }
+                }
+
                 // 팁은 판매 중일 때만 선다. 의견 · 앞으로 만들 기능 · 소개 · 백업은 LeeoKit 이 정한 차례로.
                 LeeoCheerSection<ExternalizeSpec>(tipJar: ExternalizeSpec.tipJar)
                 LeeoSupportSections<ExternalizeSpec>()

@@ -13392,6 +13392,858 @@
           }
         }
       }
+    },
+    "Why this works" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Proč to funguje"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Derfor virker det"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Warum das funktioniert"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Γιατί λειτουργεί"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Why this works"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Por qué funciona"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Miksi tämä toimii"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pourquoi ça marche"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mengapa cara ini berhasil"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Perché funziona"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "なぜ効果があるのか"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "왜 효과가 있나요"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Derfor virker det"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Waarom dit werkt"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dlaczego to działa"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Por que funciona"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Почему это работает"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Därför fungerar det"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ทำไมวิธีนี้จึงได้ผล"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neden işe yarıyor"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vì sao cách này hiệu quả"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "为什么有效"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "為什麼有效"
+          }
+        }
+      }
+    },
+    "In experiments, unfinished goals stopped intruding on people's thoughts once they wrote a specific plan for them." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "V experimentech se nesplněné cíle přestaly vtírat do myšlenek, jakmile si k nim lidé napsali konkrétní plán."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "I forsøg holdt uafsluttede mål op med at trænge sig på i tankerne, når folk skrev en konkret plan for dem."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In Experimenten drängten sich unerledigte Ziele nicht mehr in die Gedanken, sobald die Teilnehmenden einen konkreten Plan dafür aufgeschrieben hatten."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Σε πειράματα, οι ανεκπλήρωτοι στόχοι έπαψαν να εισβάλλουν στις σκέψεις όταν οι συμμετέχοντες έγραψαν ένα συγκεκριμένο σχέδιο."
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In experiments, unfinished goals stopped intruding on people's thoughts once they wrote a specific plan for them."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En varios experimentos, los objetivos pendientes dejaron de interrumpir los pensamientos en cuanto las personas escribieron un plan concreto."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kokeissa keskeneräiset tavoitteet lakkasivat tunkeutumasta ajatuksiin, kun ihmiset kirjoittivat niille tarkan suunnitelman."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lors d’expériences, les objectifs inachevés ont cessé de s’imposer à l’esprit dès que les participants ont écrit un plan précis."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dalam eksperimen, tujuan yang belum selesai berhenti mengganggu pikiran setelah orang menuliskan rencana yang jelas."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Negli esperimenti, gli obiettivi in sospeso hanno smesso di intromettersi nei pensieri quando le persone hanno scritto un piano preciso."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "実験では、終わっていない目標も、具体的な計画を書き出すと頭に割り込んでこなくなりました。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "실험에서, 끝내지 못한 목표는 구체적인 계획을 적고 나자 더는 생각을 방해하지 않았습니다."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "I eksperimenter sluttet uferdige mål å trenge seg på i tankene når folk skrev ned en konkret plan for dem."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In experimenten drongen onafgemaakte doelen zich niet meer op zodra mensen er een concreet plan voor opschreven."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "W eksperymentach niedokończone cele przestawały wdzierać się w myśli, gdy uczestnicy zapisali dla nich konkretny plan."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Em experimentos, objetivos pendentes pararam de invadir os pensamentos quando as pessoas escreveram um plano específico para eles."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "В экспериментах незавершённые цели переставали отвлекать людей, как только те записывали для них конкретный план."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "I experiment slutade ouppfyllda mål att tränga sig på i tankarna när deltagarna skrev ner en konkret plan för dem."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ในการทดลอง เป้าหมายที่ยังทำไม่เสร็จเลิกรบกวนความคิด เมื่อผู้เข้าร่วมเขียนแผนที่ชัดเจนไว้"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deneylerde, insanlar somut bir plan yazdıktan sonra yarım kalan hedefler akıllarını kurcalamayı bıraktı."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trong các thí nghiệm, những mục tiêu dang dở không còn xen vào suy nghĩ khi người tham gia viết ra một kế hoạch cụ thể."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "实验发现，为没完成的目标写下具体计划后，它们就不再干扰人们的思绪。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "實驗發現，為沒完成的目標寫下具體計畫後，它們就不再干擾人們的思緒。"
+          }
+        }
+      }
+    },
+    "People who spent five minutes before bed writing a to-do list fell asleep faster than people who listed what they had already done." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lidé, kteří si před spaním pět minut psali, co je čeká, usnuli rychleji než ti, kteří sepisovali, co už mají hotové."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Folk, der brugte fem minutter før sengetid på at skrive, hvad de skulle nå, faldt hurtigere i søvn end folk, der skrev, hvad de allerede havde gjort."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wer vor dem Schlafengehen fünf Minuten lang Aufgaben aufschrieb, schlief schneller ein als Personen, die bereits Erledigtes notierten."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Όσοι αφιέρωσαν πέντε λεπτά πριν από τον ύπνο για να γράψουν τι έχουν να κάνουν κοιμήθηκαν πιο γρήγορα από όσους έγραψαν τι είχαν ήδη κάνει."
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "People who spent five minutes before bed writing a to-do list fell asleep faster than people who listed what they had already done."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quienes dedicaron cinco minutos antes de dormir a escribir lo que tenían que hacer se durmieron antes que quienes anotaron lo que ya habían hecho."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ne, jotka kirjoittivat ennen nukkumaanmenoa viisi minuuttia tulevia tehtäviään, nukahtivat nopeammin kuin ne, jotka luettelivat jo tehtyjä asioita."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les personnes qui ont passé cinq minutes à écrire leurs tâches à venir avant de dormir se sont endormies plus vite que celles qui notaient ce qu’elles avaient déjà fait."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Orang yang meluangkan lima menit sebelum tidur untuk menulis hal yang harus dilakukan tertidur lebih cepat daripada yang menulis hal yang sudah selesai."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chi prima di dormire ha passato cinque minuti a scrivere le cose da fare si è addormentato più in fretta di chi ha elencato quelle già fatte."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "寝る前の5分間でやることを書いた人は、済んだことを書いた人より早く眠りにつきました。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "잠들기 전 5분 동안 할 일을 적은 사람은 이미 끝낸 일을 적은 사람보다 더 빨리 잠들었습니다."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De som brukte fem minutter før leggetid på å skrive hva de skulle gjøre, sovnet raskere enn de som skrev ned hva de allerede hadde gjort."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mensen die voor het slapen vijf minuten opschreven wat ze nog moesten doen, vielen sneller in slaap dan mensen die noteerden wat al klaar was."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Osoby, które przed snem przez pięć minut zapisywały, co mają do zrobienia, zasypiały szybciej niż te, które spisywały rzeczy już zrobione."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quem passou cinco minutos antes de dormir escrevendo o que tinha a fazer pegou no sono mais rápido do que quem listou o que já tinha feito."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Те, кто перед сном пять минут записывал предстоящие дела, засыпали быстрее тех, кто записывал уже сделанное."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De som ägnade fem minuter före sänggåendet åt att skriva vad de skulle göra somnade snabbare än de som skrev vad de redan hade gjort."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คนที่ใช้เวลาห้านาทีก่อนนอนเขียนสิ่งที่ต้องทำ หลับเร็วกว่าคนที่เขียนสิ่งที่ทำเสร็จแล้ว"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yatmadan önce beş dakika yapacaklarını yazanlar, yaptıklarını yazanlardan daha çabuk uykuya daldı."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Người dành năm phút trước khi ngủ để viết việc cần làm đã ngủ nhanh hơn người liệt kê những việc đã xong."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "睡前花五分钟写待办事项的人，比写下已完成事项的人更快入睡。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "睡前花五分鐘寫待辦事項的人，比寫下已完成事項的人更快入睡。"
+          }
+        }
+      }
+    },
+    "A review of the research found that leaving reminders outside your head is a highly effective way to remember what you meant to do." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přehled výzkumů ukázal, že nechat si připomínky mimo hlavu je velmi účinný způsob, jak nezapomenout na to, co jste chtěli udělat."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En gennemgang af forskningen viste, at påmindelser uden for hovedet er en meget effektiv måde at huske det, man ville gøre."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eine Übersichtsarbeit kam zu dem Ergebnis: Erinnerungen außerhalb des Kopfes abzulegen ist sehr wirksam, um an Vorhaben zu denken."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Μια ανασκόπηση ερευνών έδειξε ότι οι υπενθυμίσεις έξω από το μυαλό είναι πολύ αποτελεσματικός τρόπος να θυμάστε όσα θέλατε να κάνετε."
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A review of the research found that leaving reminders outside your head is a highly effective way to remember what you meant to do."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Una revisión de estudios concluyó que dejar recordatorios fuera de la cabeza es una forma muy eficaz de recordar lo que querías hacer."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tutkimuskatsauksen mukaan muistutusten jättäminen pään ulkopuolelle on erittäin tehokas tapa muistaa, mitä aikoi tehdä."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Une synthèse des recherches montre que laisser des rappels hors de sa tête est un moyen très efficace de se souvenir de ce qu’on voulait faire."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sebuah tinjauan penelitian menemukan bahwa menaruh pengingat di luar kepala sangat efektif untuk mengingat hal yang ingin dilakukan."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Una rassegna degli studi ha concluso che lasciare promemoria fuori dalla testa è un modo molto efficace per ricordare ciò che si voleva fare."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "研究をまとめたレビューによると、頭の外にリマインダーを残すことは、やるつもりのことを覚えておくのにとても効果的でした。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "여러 연구를 모아 살펴보니, 머리 밖에 알림을 남겨 두는 것은 하려던 일을 기억하는 데 매우 효과적이었습니다."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En gjennomgang av forskningen fant at påminnelser utenfor hodet er en svært effektiv måte å huske det du hadde tenkt å gjøre."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Een overzicht van het onderzoek liet zien dat herinneringen buiten je hoofd bewaren een zeer effectieve manier is om te onthouden wat je wilde doen."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Przegląd badań wykazał, że zostawianie przypomnień poza głową to bardzo skuteczny sposób, by pamiętać o tym, co chciało się zrobić."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uma revisão de estudos concluiu que deixar lembretes fora da cabeça é um jeito muito eficaz de lembrar o que você pretendia fazer."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обзор исследований показал: напоминания вне головы — очень действенный способ не забыть о задуманном."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En forskningsöversikt visade att påminnelser utanför huvudet är ett mycket effektivt sätt att komma ihåg det man tänkt göra."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "บทความทบทวนงานวิจัยพบว่า การฝากสิ่งเตือนความจำไว้นอกหัวเป็นวิธีที่ได้ผลดีมากในการจำสิ่งที่ตั้งใจจะทำ"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Araştırmaları derleyen bir çalışma, hatırlatıcıları zihnin dışında tutmanın yapmak istediklerinizi hatırlamada çok etkili olduğunu buldu."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Một bài tổng quan nghiên cứu cho thấy để lời nhắc ở bên ngoài đầu óc là cách rất hiệu quả để nhớ việc mình định làm."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "一篇研究综述发现，把提醒留在脑子之外，是记住要做的事非常有效的办法。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "一篇研究回顧發現，把提醒留在腦袋之外，是記住要做的事非常有效的辦法。"
+          }
+        }
+      }
+    },
+    "These studies tested the methods, not this app." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tyto studie zkoumaly metody, ne tuto aplikaci."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Studierne har testet metoderne, ikke denne app."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diese Studien haben die Methoden untersucht, nicht diese App."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Οι μελέτες αυτές εξέτασαν τις μεθόδους, όχι αυτή την εφαρμογή."
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "These studies tested the methods, not this app."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Estos estudios pusieron a prueba los métodos, no esta app."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tutkimuksissa testattiin menetelmiä, ei tätä sovellusta."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ces études ont testé les méthodes, pas cette app."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Penelitian ini menguji metodenya, bukan aplikasi ini."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Questi studi hanno messo alla prova i metodi, non questa app."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "これらの研究が確かめたのは方法であり、このアプリではありません。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 연구들은 방법을 시험한 것이며, 이 앱을 시험한 것은 아닙니다."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Studiene testet metodene, ikke denne appen."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deze onderzoeken testten de methoden, niet deze app."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Te badania sprawdzały metody, a nie tę aplikację."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esses estudos testaram os métodos, não este app."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "В этих исследованиях проверяли методы, а не это приложение."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Studierna testade metoderna, inte den här appen."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "งานวิจัยเหล่านี้ทดสอบวิธีการ ไม่ได้ทดสอบแอปนี้"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bu çalışmalar yöntemleri sınadı, bu uygulamayı değil."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Các nghiên cứu này kiểm chứng phương pháp, không phải ứng dụng này."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "这些研究验证的是方法，而不是本应用。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "這些研究驗證的是方法，而不是本 App。"
+          }
+        }
+      }
+    },
+    "Not a to-do list, not a notes app. One line to write on, one reminder in the evening, and three endings." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Není to seznam úkolů ani aplikace na poznámky. Jeden řádek na psaní, jedno připomenutí večer a tři způsoby, jak věc uzavřít."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ikke en to-do-liste og ikke en noteapp. Én linje at skrive på, én påmindelse om aftenen og tre måder at afslutte på."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine To-do-Liste, keine Notiz-App. Eine Zeile zum Schreiben, eine Erinnerung am Abend und drei Arten, etwas abzuschließen."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Δεν είναι λίστα εργασιών ούτε εφαρμογή σημειώσεων. Μία γραμμή για να γράφετε, μία υπενθύμιση το βράδυ και τρεις τρόποι να κλείσει κάτι."
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not a to-do list, not a notes app. One line to write on, one reminder in the evening, and three endings."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No es una lista de tareas ni una app de notas. Una línea para escribir, un recordatorio por la noche y tres finales."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ei tehtävälista eikä muistiinpanosovellus. Yksi rivi kirjoittamiseen, yksi muistutus illalla ja kolme tapaa päättää asia."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ni liste de tâches, ni app de notes. Une ligne pour écrire, un rappel le soir et trois façons d’en finir."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bukan daftar tugas, bukan aplikasi catatan. Satu baris untuk menulis, satu pengingat di malam hari, dan tiga cara mengakhirinya."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Non è una lista di cose da fare né un’app di note. Una riga per scrivere, un promemoria la sera e tre modi per chiudere."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "やることリストでも、メモアプリでもありません。書くための1行と、夜に1回の通知と、3つの終わらせ方だけです。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "할 일 목록도, 메모 앱도 아닙니다. 적는 한 줄, 저녁 알림 한 번, 그리고 세 가지 결말이 전부입니다."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ikke en gjøremålsliste og ikke en notatapp. Én linje å skrive på, én påminnelse om kvelden og tre måter å avslutte på."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geen takenlijst, geen notitie-app. Eén regel om op te schrijven, één herinnering in de avond en drie manieren om iets af te ronden."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "To nie lista zadań ani aplikacja do notatek. Jedna linijka do pisania, jedno przypomnienie wieczorem i trzy sposoby zakończenia sprawy."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Não é uma lista de tarefas nem um app de notas. Uma linha para escrever, um lembrete à noite e três desfechos."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не список дел и не приложение для заметок. Одна строка для записи, одно напоминание вечером и три варианта развязки."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inte en att göra-lista och inte en anteckningsapp. En rad att skriva på, en påminnelse på kvällen och tre sätt att avsluta."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่ใช่รายการสิ่งที่ต้องทำ และไม่ใช่แอปจดโน้ต มีแค่หนึ่งบรรทัดให้เขียน การเตือนหนึ่งครั้งตอนค่ำ และทางจบสามแบบ"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yapılacaklar listesi değil, not uygulaması da değil. Yazmak için bir satır, akşam bir hatırlatma ve üç farklı son."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Không phải danh sách việc cần làm, cũng không phải ứng dụng ghi chú. Một dòng để viết, một lời nhắc buổi tối và ba cách kết thúc."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "不是待办清单，也不是笔记应用。只有一行输入、晚上一次提醒和三种了结方式。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "不是待辦清單，也不是筆記 App。只有一行輸入、晚上一次提醒和三種了結方式。"
+          }
+        }
+      }
     }
   },
   "version" : "1.0"
